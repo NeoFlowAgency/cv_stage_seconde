@@ -2,10 +2,12 @@ import { initScene, getScene, getRenderer, getCamera, getControls } from './scen
 import { initObjects, droneObjects } from './objects.js';
 import { initCamera } from './camera.js';
 import { initInteractions } from './interactions.js';
+import { initUI } from './ui.js';
 
 async function main() {
   initScene();
   initCamera();
+  initUI();
   await initObjects();
   initInteractions();
 
