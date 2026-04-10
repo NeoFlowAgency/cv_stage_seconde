@@ -52,17 +52,15 @@ const PANEL_CONTENT = {
 
 export function initUI() {
   // Intro overlay disparaît après 3s
-  setTimeout(() => {
-    gsap.to(introOverlay, {
-      opacity: 0, duration: 0.5,
-      onComplete: () => introOverlay.classList.add('hidden'),
-    });
-  }, 3000);
+  gsap.to(introOverlay, {
+    opacity: 0, duration: 0.5, delay: 3,
+    onComplete: () => introOverlay.classList.add('hidden'),
+  });
 
   // Écouter les objets sélectionnés
   window.addEventListener('object:selected', (e) => {
     const { panelType } = e.detail;
-    if (panelType === 'browser') return; // géré par browser.js
+    if (!panelType || panelType === 'browser') return; // géré par browser.js
     openPanel(panelType);
   });
 
@@ -88,15 +86,19 @@ export function closePanel() {
 }
 
 function toggleTheme() {
+  const scene = getScene();
+  if (!scene) return;
+
   const toDay = !isDayMode;
   setDayMode(toDay);
 
   const target = toDay ? DAY : NIGHT;
-  const scene = getScene();
 
   gsap.killTweensOf(lights.directional);
   gsap.killTweensOf(lights.ambient);
+  gsap.killTweensOf(lights.ambient.color);
   gsap.killTweensOf(lights.pointLed);
+  gsap.killTweensOf(scene.background);
 
   gsap.to(lights.directional, { intensity: target.dirIntensity, duration: 0.8 });
   gsap.to(lights.ambient, { intensity: target.ambIntensity, duration: 0.8 });
@@ -123,7 +125,9 @@ function toggleTheme() {
 }
 
 function addPanelStyles() {
+  if (document.getElementById('ui-panel-styles')) return;
   const s = document.createElement('style');
+  s.id = 'ui-panel-styles';
   s.textContent = `
     #panel-content h2 { font-size: 22px; margin-bottom: 4px; }
     #panel-content h3 { font-size: 13px; margin: 16px 0 6px; opacity: 0.6; text-transform: uppercase; letter-spacing: 1px; }

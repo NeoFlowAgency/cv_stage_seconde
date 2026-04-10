@@ -3,13 +3,17 @@ import { initObjects, droneObjects } from './objects.js';
 import { initCamera } from './camera.js';
 import { initInteractions } from './interactions.js';
 import { initUI } from './ui.js';
+import { initBrowser } from './browser.js';
+import { initAnimations, updateAnimations } from './animations.js';
 
 async function main() {
   initScene();
   initCamera();
   initUI();
+  initBrowser();
   await initObjects();
   initInteractions();
+  initAnimations();
 
   const renderer = getRenderer();
   const scene = getScene();
@@ -19,6 +23,9 @@ async function main() {
   function animate() {
     requestAnimationFrame(animate);
     controls.update();
+
+    // Drone float + arm animations
+    updateAnimations(performance.now());
 
     // Rotation helices drones
     droneObjects.forEach(drone => {

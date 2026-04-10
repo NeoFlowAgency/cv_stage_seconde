@@ -3,6 +3,7 @@ import { getScene } from './scene.js';
 
 export const interactiveObjects = [];
 export const droneObjects = [];
+export const armParts = { arm1: null, arm2: null };
 
 export async function initObjects() {
   const scene = getScene();
@@ -152,6 +153,9 @@ function buildPlaceholders(scene) {
   arm1.userData.armPart = 'arm1';
   arm2.userData.objectId = 'robot-arm';
   arm2.userData.armPart = 'arm2';
+
+  armParts.arm1 = arm1;
+  armParts.arm2 = arm2;
 
   interactiveObjects.push(armBase, arm1, arm2);
   scene.add(armBase, arm1, arm2);

@@ -73,12 +73,4 @@ export function getControls() { return controls; }
 
 export function setDayMode(isDay) {
   isDayMode = isDay;
-  // Mise à jour immédiate — ui.js peut ensuite animer via GSAP par-dessus
-  const config = isDay ? DAY : NIGHT;
-  if (lights.directional) lights.directional.intensity = config.dirIntensity;
-  if (lights.ambient) {
-    lights.ambient.intensity = config.ambIntensity;
-    lights.ambient.color.setHex(config.ambColor);
-  }
-  if (lights.pointLed) lights.pointLed.intensity = config.ledIntensity;
 }
