@@ -1,8 +1,10 @@
 import { initScene, getScene, getRenderer, getCamera, getControls } from './scene.js';
 import { initObjects, droneObjects } from './objects.js';
+import { initCamera } from './camera.js';
 
 async function main() {
   initScene();
+  initCamera();
   await initObjects();
 
   const renderer = getRenderer();
