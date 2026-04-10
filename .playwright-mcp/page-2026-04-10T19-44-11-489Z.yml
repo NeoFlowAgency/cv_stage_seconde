@@ -1,0 +1,6 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - paragraph: Explore mon bureau — clique sur les objets
+  - button "Toggle jour/nuit" [ref=e3] [cursor=pointer]: ☀️
+  - complementary [ref=e4]:
+    - button "✕" [ref=e5] [cursor=pointer]
