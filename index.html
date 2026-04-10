@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noakim Grelier — Portfolio 3D</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <canvas id="cv-canvas"></canvas>
+
+  <div id="loader">
+    <div id="loader-bar"><div id="loader-progress"></div></div>
+    <p id="loader-text">Chargement...</p>
+  </div>
+
+  <div id="intro-overlay">
+    <p>Explore mon bureau — clique sur les objets</p>
+  </div>
+
+  <div id="mobile-warning">
+    <p>🖥️ Ce site est conçu pour desktop.<br>Ouvre-le sur un ordinateur.</p>
+  </div>
+
+  <button id="theme-toggle" aria-label="Toggle jour/nuit">☀️</button>
+
+  <aside id="side-panel" class="hidden">
+    <button id="panel-close">✕</button>
+    <div id="panel-content"></div>
+  </aside>
+
+  <div id="browser-overlay" class="hidden">
+    <div id="fake-browser">
+      <div id="browser-titlebar">
+        <div class="traffic-lights">
+          <span class="tl red" id="browser-close"></span>
+          <span class="tl orange"></span>
+          <span class="tl green"></span>
+        </div>
+        <span id="browser-title">Noakim's Portfolio Browser</span>
+      </div>
+      <div id="browser-tabs"></div>
+      <div id="browser-addressbar">
+        <button id="browser-back">←</button>
+        <button id="browser-forward">→</button>
+        <button id="browser-reload">↺</button>
+        <input id="browser-url" type="text" readonly />
+      </div>
+      <div id="browser-content">
+        <iframe id="browser-iframe" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+        <div id="browser-blocked" class="hidden">
+          <p>Ce site ne peut pas être affiché dans un cadre.</p>
+          <button id="browser-open-external">Ouvrir dans un nouvel onglet →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
