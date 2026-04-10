@@ -1,7 +1,9 @@
 import { initScene, getScene, getRenderer, getCamera, getControls } from './scene.js';
+import { initObjects, droneObjects } from './objects.js';
 
 async function main() {
   initScene();
+  await initObjects();
 
   const renderer = getRenderer();
   const scene = getScene();
@@ -11,6 +13,14 @@ async function main() {
   function animate() {
     requestAnimationFrame(animate);
     controls.update();
+
+    // Rotation helices drones
+    droneObjects.forEach(drone => {
+      drone.traverse(obj => {
+        if (obj.userData.isHelix) obj.rotation.y += 0.25;
+      });
+    });
+
     renderer.render(scene, camera);
   }
   animate();
