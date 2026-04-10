@@ -1,0 +1,114 @@
+<h2>Interface "Intérieur du PC" — ambiance visuelle</h2>
+<p class="subtitle">Quand tu cliques sur l'écran, la caméra zoome dedans et cette interface apparaît. Choisis l'ambiance.</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="os-dark" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0a0a0f;height:200px;border-radius:8px;overflow:hidden;position:relative;font-family:monospace;">
+      <!-- Fake OS interface dark -->
+      <div style="background:#111118;height:22px;display:flex;align-items:center;padding:0 10px;gap:6px;border-bottom:1px solid #ffffff10;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#ff5f57"></div>
+        <div style="width:8px;height:8px;border-radius:50%;background:#febc2e"></div>
+        <div style="width:8px;height:8px;border-radius:50%;background:#28c840"></div>
+        <span style="color:#ffffff40;font-size:10px;margin-left:auto">NOAKIM.DEV — Portfolio OS</span>
+      </div>
+      <!-- Sidebar -->
+      <div style="display:flex;height:calc(100% - 22px)">
+        <div style="width:140px;background:#0d0d18;padding:10px;border-right:1px solid #ffffff08">
+          <div style="color:#ffffff30;font-size:9px;letter-spacing:2px;margin-bottom:8px">PROJETS</div>
+          <div style="color:#7c3aed;font-size:10px;padding:4px 6px;background:#7c3aed15;border-radius:4px;margin-bottom:3px;border-left:2px solid #7c3aed">⬡ Neoflow BOS</div>
+          <div style="color:#ffffff60;font-size:10px;padding:4px 6px;margin-bottom:3px">⬡ My Own Jarvis</div>
+          <div style="color:#ffffff60;font-size:10px;padding:4px 6px;margin-bottom:3px">⬡ NEO Robot</div>
+          <div style="color:#ffffff60;font-size:10px;padding:4px 6px;margin-bottom:3px">⬡ N8N Automations</div>
+          <div style="color:#ffffff20;font-size:9px;letter-spacing:2px;margin:10px 0 8px">INFOS</div>
+          <div style="color:#ffffff60;font-size:10px;padding:4px 6px;margin-bottom:3px">⬡ À propos</div>
+          <div style="color:#ffffff60;font-size:10px;padding:4px 6px">⬡ Contact</div>
+        </div>
+        <!-- Main content -->
+        <div style="flex:1;padding:12px;overflow:hidden">
+          <div style="color:#7c3aed;font-size:13px;font-weight:bold;margin-bottom:4px">Neoflow BOS</div>
+          <div style="color:#ffffff50;font-size:9px;margin-bottom:10px">SaaS · En cours · 6 mois</div>
+          <div style="background:#7c3aed10;border:1px solid #7c3aed30;border-radius:6px;height:55px;display:flex;align-items:center;justify-content:center;margin-bottom:8px">
+            <span style="color:#7c3aed40;font-size:9px">[ aperçu projet ]</span>
+          </div>
+          <div style="color:#ffffff60;font-size:9px;line-height:1.5">Concurrent direct à Skara. Gestion complète magasins meubles & literie.</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <div style="background:#7c3aed20;border:1px solid #7c3aed40;border-radius:4px;padding:2px 6px;color:#7c3aed;font-size:8px">Voir le site →</div>
+            <div style="background:#ffffff08;border:1px solid #ffffff15;border-radius:4px;padding:2px 6px;color:#ffffff40;font-size:8px">GitHub</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — OS Sombre / Dev Portfolio</h3>
+      <p>Interface style macOS dark mode. Sidebar avec projets, panneau principal avec aperçu. Très lisible, très pro "dev".</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="terminal" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0d1117;height:200px;border-radius:8px;overflow:hidden;position:relative;font-family:'Courier New',monospace;">
+      <!-- Terminal style -->
+      <div style="background:#161b22;height:22px;display:flex;align-items:center;padding:0 10px;gap:6px;border-bottom:1px solid #30363d;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#ff5f57"></div>
+        <div style="width:8px;height:8px;border-radius:50%;background:#febc2e"></div>
+        <div style="width:8px;height:8px;border-radius:50%;background:#28c840"></div>
+        <span style="color:#8b949e;font-size:10px;margin-left:6px">noakim@portfolio ~ </span>
+      </div>
+      <div style="padding:10px;height:calc(100% - 22px);overflow:hidden">
+        <div style="color:#8b949e;font-size:9px;margin-bottom:8px"># Bienvenue dans mon portfolio — tape une commande</div>
+        <div style="margin-bottom:6px"><span style="color:#28c840;font-size:9px">noakim@portfolio</span><span style="color:#8b949e;font-size:9px"> ~ $ </span><span style="color:#e6edf3;font-size:9px">ls projects/</span></div>
+        <div style="color:#79c0ff;font-size:9px;margin-left:8px;margin-bottom:8px">neoflow-bos/&nbsp;&nbsp; my-own-jarvis/&nbsp;&nbsp; neo-robot/&nbsp;&nbsp; n8n-automations/</div>
+        <div style="margin-bottom:6px"><span style="color:#28c840;font-size:9px">noakim@portfolio</span><span style="color:#8b949e;font-size:9px"> ~ $ </span><span style="color:#e6edf3;font-size:9px">cat neoflow-bos/readme.md</span></div>
+        <div style="color:#e6edf3;font-size:9px;margin-left:8px;line-height:1.6">
+          <span style="color:#ffa657"># Neoflow BOS</span><br>
+          SaaS de gestion pour magasins<br>
+          Stack: Next.js · Supabase · Stripe<br>
+          <span style="color:#3fb950">Status: En production ✓</span>
+        </div>
+        <div style="margin-top:8px;display:flex;align-items:center;gap:4px"><span style="color:#28c840;font-size:9px">noakim@portfolio</span><span style="color:#8b949e;font-size:9px"> ~ $ </span><span style="color:#e6edf3;font-size:9px;border-right:2px solid #e6edf3;animation:blink 1s infinite">_</span></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Terminal / Hacker</h3>
+      <p>Interface style terminal GitHub. On "tape" des commandes pour explorer les projets. Très original, mais moins accessible pour des recruteurs non-dev.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="glassmorphism" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);height:200px;border-radius:8px;overflow:hidden;position:relative;font-family:system-ui,sans-serif;">
+      <!-- Glassmorphism cards -->
+      <div style="padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:6px;height:100%;box-sizing:border-box">
+        <div style="background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:8px;">
+          <div style="width:20px;height:20px;background:linear-gradient(135deg,#7c3aed,#a855f7);border-radius:6px;margin-bottom:6px;display:flex;align-items:center;justify-content:center;font-size:10px">⚡</div>
+          <div style="color:#fff;font-size:9px;font-weight:600;margin-bottom:2px">Neoflow BOS</div>
+          <div style="color:#ffffff50;font-size:8px">SaaS · Production</div>
+          <div style="margin-top:6px;background:linear-gradient(90deg,#7c3aed,#a855f7);border-radius:3px;padding:2px 6px;color:#fff;font-size:7px;display:inline-block">Voir →</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:8px;">
+          <div style="width:20px;height:20px;background:linear-gradient(135deg,#06b6d4,#0ea5e9);border-radius:6px;margin-bottom:6px;display:flex;align-items:center;justify-content:center;font-size:10px">🤖</div>
+          <div style="color:#fff;font-size:9px;font-weight:600;margin-bottom:2px">My Own Jarvis</div>
+          <div style="color:#ffffff50;font-size:8px">IA locale · En cours</div>
+          <div style="margin-top:6px;background:linear-gradient(90deg,#06b6d4,#0ea5e9);border-radius:3px;padding:2px 6px;color:#fff;font-size:7px;display:inline-block">Voir →</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:8px;">
+          <div style="width:20px;height:20px;background:linear-gradient(135deg,#f97316,#ef4444);border-radius:6px;margin-bottom:6px;display:flex;align-items:center;justify-content:center;font-size:10px">🦾</div>
+          <div style="color:#fff;font-size:9px;font-weight:600;margin-bottom:2px">NEO Robot</div>
+          <div style="color:#ffffff50;font-size:8px">Hardware · En cours</div>
+          <div style="margin-top:6px;background:linear-gradient(90deg,#f97316,#ef4444);border-radius:3px;padding:2px 6px;color:#fff;font-size:7px;display:inline-block">Voir →</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:8px;">
+          <div style="width:20px;height:20px;background:linear-gradient(135deg,#10b981,#059669);border-radius:6px;margin-bottom:6px;display:flex;align-items:center;justify-content:center;font-size:10px">⚙️</div>
+          <div style="color:#fff;font-size:9px;font-weight:600;margin-bottom:2px">N8N Automations</div>
+          <div style="color:#ffffff50;font-size:8px">Outils · Divers</div>
+          <div style="margin-top:6px;background:linear-gradient(90deg,#10b981,#059669);border-radius:3px;padding:2px 6px;color:#fff;font-size:7px;display:inline-block">Voir →</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Glassmorphism / Cards</h3>
+      <p>Grille de cartes flottantes avec effet verre. Chaque projet = une carte avec couleur propre. Très moderne, très lisible, accessible à tous les recruteurs.</p>
+    </div>
+  </div>
+
+</div>
+<p class="subtitle" style="margin-top:14px;font-size:12px">💡 Clique pour sélectionner, puis dis-moi dans le terminal. Ces 3 styles peuvent aussi être mixés.</p>
