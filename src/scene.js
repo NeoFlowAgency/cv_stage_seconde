@@ -10,11 +10,11 @@ export const lights = {
 };
 
 export const DAY = {
-  dirIntensity: 1.2,
-  ambIntensity: 0.6,
-  ambColor: 0xfff4e0,
+  dirIntensity: 1.4,
+  ambIntensity: 0.7,
+  ambColor: 0xfff8f2,
   ledIntensity: 0,
-  bg: new THREE.Color(0xc8d8e8),
+  bg: new THREE.Color(0xf0eeea),  // blanc cassé comme les murs
 };
 
 export const NIGHT = {
@@ -39,23 +39,31 @@ export function initScene() {
   scene = new THREE.Scene();
   scene.background = DAY.bg.clone();
 
-  camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 100);
-  camera.position.set(2, 1.8, 3.5);
+  // Vue "assis au bureau" — caméra à hauteur des yeux face à l'écran
+  camera = new THREE.PerspectiveCamera(65, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(0, 1.05, 1.2);
 
   controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true;
   controls.dampingFactor = 0.05;
   controls.enablePan = false;
-  controls.minDistance = 1.5;
-  controls.maxDistance = 6;
-  controls.maxPolarAngle = Math.PI / 2 - 0.05;
-  controls.target.set(0, 0.7, 0);
+  controls.minDistance = 0.5;
+  controls.maxDistance = 4;
+  controls.maxPolarAngle = Math.PI / 2 + 0.1;
+  controls.target.set(0, 0.85, -0.3);
   controls.update();
 
-  lights.directional = new THREE.DirectionalLight(0xfff4e0, DAY.dirIntensity);
-  lights.directional.position.set(3, 5, 4);
+  // Lumière naturelle depuis la fenêtre à droite
+  lights.directional = new THREE.DirectionalLight(0xfff8f0, DAY.dirIntensity);
+  lights.directional.position.set(4, 5, 1);
   lights.directional.castShadow = true;
   lights.directional.shadow.mapSize.set(2048, 2048);
+  lights.directional.shadow.camera.near = 0.1;
+  lights.directional.shadow.camera.far = 20;
+  lights.directional.shadow.camera.left = -3;
+  lights.directional.shadow.camera.right = 3;
+  lights.directional.shadow.camera.top = 3;
+  lights.directional.shadow.camera.bottom = -3;
   scene.add(lights.directional);
 
   lights.ambient = new THREE.AmbientLight(DAY.ambColor, DAY.ambIntensity);

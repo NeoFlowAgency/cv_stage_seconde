@@ -2,8 +2,8 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 import { getCamera, getControls } from './scene.js';
 
-const INIT_POS = new THREE.Vector3(2, 1.8, 3.5);
-const INIT_TARGET = new THREE.Vector3(0, 0.7, 0);
+const INIT_POS = new THREE.Vector3(0, 1.05, 1.2);
+const INIT_TARGET = new THREE.Vector3(0, 0.85, -0.3);
 
 export function initCamera() {
   // Exported for symmetry — no init needed
