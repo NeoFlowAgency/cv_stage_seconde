@@ -5,6 +5,7 @@ import { initInteractions } from './interactions.js';
 import { initUI } from './ui.js';
 import { initBrowser } from './browser.js';
 import { initAnimations, updateAnimations } from './animations.js';
+import { loadModels } from './models.js';
 
 async function main() {
   initScene();
@@ -14,6 +15,7 @@ async function main() {
   await initObjects();
   initInteractions();
   initAnimations();
+  loadModels(); // charge les GLB en arrière-plan (pas de await — apparaissent progressivement)
 
   const renderer = getRenderer();
   const scene = getScene();
