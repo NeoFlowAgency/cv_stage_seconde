@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - navigation:
+    - link "← NG" [ref=e2]:
+      - /url: /
+    - generic [ref=e3]:
+      - link "Projets" [ref=e4]:
+        - /url: /#projects
+      - link "Contact" [ref=e5]:
+        - /url: /#contact
+  - banner [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: SaaS B2B · En développement
+      - heading "Neoflow BOS" [level=1] [ref=e9]
+      - paragraph [ref=e10]: Back-office SaaS pour la gestion de magasins de meubles
+      - generic [ref=e11]:
+        - generic [ref=e12]: 2024 – présent
+        - generic [ref=e13]: Solo
+        - generic [ref=e14]: SaaS
+  - img [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - heading "Le projet" [level=2] [ref=e19]
+      - paragraph [ref=e20]: "Neoflow BOS est mon premier vrai SaaS B2B. L'idée : créer un back-office moderne, simple et complet pour les magasins de meubles indépendants qui galèrent avec des outils vieillissants ou inexistants."
+      - paragraph [ref=e21]: Construit entièrement avec l'IA comme outil de développement — proof of concept que quelqu'un qui ne code pas peut quand même construire un produit fonctionnel et ambitieux.
+    - img [ref=e23]
+    - generic [ref=e24]:
+      - heading "Ce que ça fait" [level=2] [ref=e25]
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: 📦
+          - heading "Gestion du stock" [level=3] [ref=e29]
+          - paragraph [ref=e30]: Suivi des produits, alertes de rupture, gestion des références.
+        - generic [ref=e31]:
+          - generic [ref=e32]: 🛒
+          - heading "Commandes" [level=3] [ref=e33]
+          - paragraph [ref=e34]: Création, suivi et historique des commandes clients.
+        - generic [ref=e35]:
+          - generic [ref=e36]: 📊
+          - heading "Analytics" [level=3] [ref=e37]
+          - paragraph [ref=e38]: Tableau de bord avec les métriques clés du magasin.
+        - generic [ref=e39]:
+          - generic [ref=e40]: 👥
+          - heading "Multi-utilisateurs" [level=3] [ref=e41]
+          - paragraph [ref=e42]: Accès par rôle pour les gérants et employés.
+    - img [ref=e44]
+    - generic [ref=e45]:
+      - heading "Stack technique" [level=2] [ref=e46]
+      - generic [ref=e47]:
+        - generic [ref=e48]: Next.js 15
+        - generic [ref=e49]: React
+        - generic [ref=e50]: TypeScript
+        - generic [ref=e51]: Supabase
+        - generic [ref=e52]: PostgreSQL
+        - generic [ref=e53]: Tailwind CSS
+        - generic [ref=e54]: Vercel
+        - generic [ref=e55]: Claude Code
+    - img [ref=e57]
+    - generic [ref=e58]:
+      - heading "Tester le produit" [level=2] [ref=e59]
+      - paragraph [ref=e60]: Le SaaS est en cours de développement actif. Une démo sera disponible prochainement — tu pourras te connecter directement sur un compte de démonstration et explorer toutes les fonctionnalités.
+      - generic [ref=e62]: Démo disponible bientôt
+  - contentinfo [ref=e63]:
+    - link "← Retour au portfolio" [ref=e64]:
+      - /url: /
+    - link "Neoflow Agency →" [ref=e65]:
+      - /url: /projects/neoflow-agency.html

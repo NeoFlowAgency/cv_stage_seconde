@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Horizon Drone Creation — Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"/>
+  <link rel="stylesheet" href="/src/project.css"/>
+</head>
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+  <nav id="nav">
+    <a class="nav-logo" href="/">← NG</a>
+    <div class="nav-links">
+      <a href="/portfolio.html#projects">Projets</a>
+      <a href="/portfolio.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="proj-hero">
+    <div class="proj-hero-inner">
+      <span class="proj-category">Drones · Vidéo · Créatif</span>
+      <h1 class="proj-title">Horizon Drone</h1>
+      <p class="proj-lead">Captation vidéo aérienne pour événements sportifs. DJI Mini 4 Pro pour la stabilité 4K, Avata 360 pour le FPV cinématique immersif.</p>
+      <div class="proj-meta">
+        <div class="proj-meta-item"><span class="proj-meta-label">Équipement</span><span class="proj-meta-value">DJI Mini 4 Pro + Avata 360</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Spécialité</span><span class="proj-meta-value">Événements sportifs</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Qualité</span><span class="proj-meta-value">4K stabilisé</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Statut</span><span class="proj-meta-value">Actif</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="proj-illo-banner">
+    <svg viewBox="0 0 640 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Drone vue de dessus — DJI style -->
+      <!-- Corps central -->
+      <rect x="286" y="76" width="68" height="48" rx="8" stroke="#0A0A0A" stroke-width="1.5"/>
+      <!-- Croix des bras -->
+      <line x1="320" y1="76" x2="320" y2="50"  stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+      <line x1="320" y1="124" x2="320" y2="150" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+      <line x1="286" y1="100" x2="254" y2="100" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+      <line x1="354" y1="100" x2="386" y2="100" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+      <!-- Moteurs aux 4 coins -->
+      <circle cx="286" cy="76"  r="18" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="286" cy="76"  r="10" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <circle cx="354" cy="76"  r="18" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="354" cy="76"  r="10" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <circle cx="286" cy="124" r="18" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="286" cy="124" r="10" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <circle cx="354" cy="124" r="18" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="354" cy="124" r="10" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <!-- Hélices en rotation (pointillés) -->
+      <circle cx="286" cy="76"  r="26" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.2"/>
+      <circle cx="354" cy="76"  r="26" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.2"/>
+      <circle cx="286" cy="124" r="26" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.2"/>
+      <circle cx="354" cy="124" r="26" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.2"/>
+      <!-- Caméra centrale -->
+      <circle cx="320" cy="100" r="12" stroke="#0A0A0A" stroke-width="1.5"/>
+      <circle cx="320" cy="100" r="5"  stroke="#0A0A0A" stroke-width="1" opacity="0.5"/>
+      <!-- Ondes signal télécommande -->
+      <path d="M 140 84 Q 150 84 150 100 Q 150 116 140 116" stroke="#0A0A0A" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.3"/>
+      <path d="M 124 72 Q 140 72 140 100 Q 140 128 124 128" stroke="#0A0A0A" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.18"/>
+      <path d="M 108 60 Q 130 60 130 100 Q 130 140 108 140" stroke="#0A0A0A" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.08"/>
+      <!-- Télécommande -->
+      <rect x="56" y="84" width="52" height="32" rx="6" stroke="#0A0A0A" stroke-width="1.5"/>
+      <circle cx="70"  cy="100" r="6"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <circle cx="94"  cy="100" r="6"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Frame vidéo droite -->
+      <rect x="452" y="60" width="140" height="80" rx="6" stroke="#0A0A0A" stroke-width="1.5"/>
+      <rect x="458" y="66" width="128" height="68" rx="3" fill="#0A0A0A" opacity="0.04"/>
+      <!-- Lignes de cadrage -->
+      <line x1="452" y1="87"  x2="592" y2="87"  stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="452" y1="113" x2="592" y2="113" stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="499" y1="60"  x2="499" y2="140" stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="545" y1="60"  x2="545" y2="140" stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <!-- Rec indicator -->
+      <circle cx="580" cy="74" r="5" stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <circle cx="580" cy="74" r="2" fill="#0A0A0A" opacity="0.3"/>
+      <text x="452" y="158" font-family="monospace" font-size="9" fill="#0A0A0A" opacity="0.25">4K · DJI Mini 4 Pro</text>
+    </svg>
+  </div>
+
+  <main class="proj-content">
+    <section class="proj-block">
+      <span class="proj-block-label">Le projet</span>
+      <h2>L'image aérienne accessible.</h2>
+      <p>Horizon Drone Creation, c'est la captation vidéo aérienne avec deux approches complémentaires : la stabilité et la précision du DJI Mini 4 Pro pour les plans professionnels en 4K, et l'immersion totale du FPV avec l'Avata 360 pour les séquences cinématiques.</p>
+      <p>Principalement pour les événements sportifs — matchs, tournois, courses — où la prise de vue aérienne apporte une dimension visuelle impossible au sol.</p>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Équipement</span>
+      <h2>Ce que j'utilise.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="5"  stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="6"  x2="18" y2="2"  stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="18" y1="34" x2="18" y2="30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="6"  y1="18" x2="2"  y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="34" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>DJI Mini 4 Pro</h3>
+          <p>4K60fps stabilisé, plans cinématiques lisses, portée longue distance. La référence pour l'image professionnelle.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M6 28L18 6l12 22H6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="18" y1="18" x2="18" y2="24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="27" r="1.5" fill="currentColor"/></svg>
+          <h3>DJI Avata 360</h3>
+          <p>FPV immersif avec caméra 360°. Pour les séquences dynamiques, les passages au ras du sol, le cinéma aérien.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="10" width="28" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M14 28v4M22 28v4M10 32h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M10 18l3 3 5-6 3 3 5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Montage vidéo</h3>
+          <p>Prise de vue + post-production. Étalonnage, stabilisation, export adapté aux différents usages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Clientèle & développement</span>
+      <h2>Ce que je vise.</h2>
+      <ul class="learned-list">
+        <li>Événements sportifs — matchs de foot, tournois, courses. Là où la vue du dessus change tout.</li>
+        <li>Prochainement : immobilier. Présentation de propriétés avec survol extérieur + visite intérieure.</li>
+        <li>Travailler la post-production : LUTs, étalonnage, montage rythmé pour rendre les vidéos mémorables.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="proj-footer">
+    <a href="/projects/jarvis.html" class="footer-link">← My Own Jarvis</a>
+    <a href="/portfolio.html#projects" class="footer-link">Retour aux projets →</a>
+  </footer>
+
+  <script type="module" src="/src/project-page.js"></script>
+</body>
+</html>

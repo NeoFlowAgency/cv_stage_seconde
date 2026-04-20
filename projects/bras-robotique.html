@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bras Robotique — Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"/>
+  <link rel="stylesheet" href="/src/project.css"/>
+</head>
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+  <nav id="nav">
+    <a class="nav-logo" href="/">← NG</a>
+    <div class="nav-links">
+      <a href="/portfolio.html#projects">Projets</a>
+      <a href="/portfolio.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="proj-hero">
+    <div class="proj-hero-inner">
+      <span class="proj-category">Hardware · Robotique · Passion</span>
+      <h1 class="proj-title">Bras Robotique</h1>
+      <p class="proj-lead">Un bras articulé 5 axes construit de zéro — pièces imprimées en 3D, servomoteurs SG90, contrôle WiFi via ESP32. Futur bras de Jarvis V2.</p>
+      <div class="proj-meta">
+        <div class="proj-meta-item"><span class="proj-meta-label">Démarrage</span><span class="proj-meta-value">Mars 2026</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Base</span><span class="proj-meta-value">OpenClaw (open source)</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Contrôleur</span><span class="proj-meta-value">ESP32</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Statut</span><span class="proj-meta-value">En construction</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="proj-illo-banner">
+    <svg viewBox="0 0 640 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Base fixe -->
+      <rect x="270" y="164" width="100" height="20" rx="4" stroke="#0A0A0A" stroke-width="1.5"/>
+      <rect x="254" y="180" width="132" height="12" rx="3" stroke="#0A0A0A" stroke-width="1" opacity="0.3"/>
+      <!-- Segment 1 — bras bas -->
+      <rect x="308" y="100" width="24" height="68" rx="6" stroke="#0A0A0A" stroke-width="1.5"/>
+      <!-- Joint 1 — rotule base -->
+      <circle cx="320" cy="164" r="10" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="320" cy="164" r="4"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Joint 2 — coude bas -->
+      <circle cx="320" cy="100" r="10" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="320" cy="100" r="4"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Segment 2 — avant-bras (incliné) -->
+      <line x1="320" y1="100" x2="390" y2="54" stroke="#0A0A0A" stroke-width="14" stroke-linecap="round" opacity="0.06"/>
+      <line x1="320" y1="100" x2="390" y2="54" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+      <!-- Joint 3 — coude haut -->
+      <circle cx="390" cy="54" r="10" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="390" cy="54" r="4"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Segment 3 — poignet -->
+      <line x1="390" y1="54" x2="450" y2="44" stroke="#0A0A0A" stroke-width="10" stroke-linecap="round" opacity="0.06"/>
+      <line x1="390" y1="54" x2="450" y2="44" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Joint 4 — poignet -->
+      <circle cx="450" cy="44" r="8" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <circle cx="450" cy="44" r="3"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Pince — 2 doigts -->
+      <path d="M 450 44 L 480 30" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 450 44 L 480 56" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="480" cy="30" r="4" stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <circle cx="480" cy="56" r="4" stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Annotations axes -->
+      <text x="295" y="135" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.2" text-anchor="middle">S1</text>
+      <text x="346" y="78" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.2" text-anchor="middle">S2</text>
+      <text x="418" y="48" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.2" text-anchor="middle">S3</text>
+      <text x="452" y="32" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.2" text-anchor="middle">S4</text>
+      <!-- Servomoteur dessin gauche -->
+      <rect x="78" y="72" width="44" height="56" rx="5" stroke="#0A0A0A" stroke-width="1.5"/>
+      <rect x="86" y="80" width="28" height="18" rx="2" stroke="#0A0A0A" stroke-width="1" opacity="0.3"/>
+      <line x1="100" y1="98" x2="100" y2="116" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+      <rect x="96" y="116" width="8" height="12" rx="2" stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <text x="100" y="148" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.25" text-anchor="middle">SG90</text>
+      <!-- ESP32 schema droit -->
+      <rect x="516" y="66" width="88" height="60" rx="5" stroke="#0A0A0A" stroke-width="1.5"/>
+      <line x1="524" y1="80"  x2="596" y2="80"  stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="524" y1="92"  x2="596" y2="92"  stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="524" y1="104" x2="596" y2="104" stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <line x1="524" y1="116" x2="596" y2="116" stroke="#0A0A0A" stroke-width="0.8" opacity="0.15"/>
+      <!-- Pins gauche -->
+      <line x1="510" y1="76"  x2="516" y2="76"  stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <line x1="510" y1="88"  x2="516" y2="88"  stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <line x1="510" y1="100" x2="516" y2="100" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <line x1="510" y1="112" x2="516" y2="112" stroke="#0A0A0A" stroke-width="1" opacity="0.35"/>
+      <text x="560" y="148" font-family="monospace" font-size="8" fill="#0A0A0A" opacity="0.25" text-anchor="middle">ESP32</text>
+      <!-- Fil de connexion -->
+      <path d="M 122 100 Q 200 100 200 100 Q 300 100 320 100" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.15"/>
+      <path d="M 516 96 Q 490 96 490 96 Q 450 96 450 44" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="4 3" opacity="0.15"/>
+      <!-- Label -->
+      <text x="320" y="196" font-family="monospace" font-size="9" fill="#0A0A0A" opacity="0.25" text-anchor="middle">Bras 5 axes — SG90 × 5 — ESP32</text>
+    </svg>
+  </div>
+
+  <main class="proj-content">
+    <section class="proj-block">
+      <span class="proj-block-label">Le projet</span>
+      <h2>Construire ce qu'on ne peut pas acheter.</h2>
+      <p>Un bras robotique articulé construit de zéro — pas un kit clé en main. Base open source OpenClaw, pièces imprimées en 3D, assemblées et pilotées par ESP32. Projet en cours, conçu dès le départ pour s'intégrer à Jarvis V2.</p>
+      <p>Ce projet a deux faces : le <strong>hardware</strong> (mécanique, électronique) et le <strong>software</strong> (contrôle, communication, intégration avec le serveur Flask de Jarvis).</p>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Hardware</span>
+      <h2>Ce qui est physique.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="3" fill="currentColor" opacity="0.3"/></svg>
+          <h3>Structure OpenClaw</h3>
+          <p>Pièces imprimées en 3D, inspirées de l'open source OpenClaw. 5 axes articulés, pince à 2 doigts, assemblage boulonné.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="13" x2="18" y2="23" stroke="currentColor" stroke-width="2"/></svg>
+          <h3>5 × Servo SG90</h3>
+          <p>Un servomoteur SG90 par axe. Signal PWM depuis l'ESP32. Alimentation séparée 5V pour éviter les chutes de tension.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="6" y="8" width="24" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="1" opacity="0.4"/><line x1="4" y1="13" x2="6" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="19" x2="6" y2="19" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="13" x2="32" y2="13" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>ESP32 — cerveau</h3>
+          <p>Gère les 5 signaux PWM simultanément. Serveur HTTP embarqué. Communication WiFi avec Flask.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Software</span>
+      <h2>Ce qui est logiciel.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="6" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="14" x2="32" y2="14" stroke="currentColor" stroke-width="1.5" opacity="0.3"/><path d="M10 20h6M10 24h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><rect x="24" y="17" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1" opacity="0.4"/></svg>
+          <h3>Interface web embarquée</h3>
+          <p>Page HTML/JS servie directement depuis l'ESP32. Sliders pour chaque axe (0°–180°), bouton pince. Aucune appli à installer.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M8 18h4l3-8 4 16 3-10 3 6 3-4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>API REST ESP32</h3>
+          <p>Endpoints HTTP sur l'ESP32 : <code style="font-size:11px;opacity:0.7">/servo?axis=0&angle=90</code>. Réponse JSON. Compatible avec Flask.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M6 30L18 6l12 24" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 22h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Intégration Jarvis V2</h3>
+          <p>Flask peut envoyer des séquences de mouvement via HTTP. Le bras devient un "effecteur" de l'IA : Jarvis dit, le bras fait.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Stack technique</span>
+      <h2>Les outils utilisés.</h2>
+      <div class="proj-tags">
+        <span>ESP32</span><span>C++ / Arduino IDE</span><span>Servomoteurs SG90</span>
+        <span>PWM multi-canaux</span><span>OpenClaw</span><span>Impression 3D</span>
+        <span>HTML/JS embarqué</span><span>API REST WiFi</span><span>Python Flask</span>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Ce que j'apprends</span>
+      <h2>Les vraies leçons.</h2>
+      <ul class="learned-list">
+        <li>Hardware et software ne se déboguent pas pareil — quand le bras ne bouge pas, c'est parfois juste une vis mal serrée.</li>
+        <li>Alimenter correctement les servos : ils tirent trop de courant pour l'ESP32 seul, il faut une alim dédiée.</li>
+        <li>Concevoir pour l'intégration dès le départ : l'API REST du bras est pensée pour être appelée par Flask, pas juste depuis un navigateur.</li>
+        <li>La cinématique directe (angles → position) vs inverse (position → angles) — un vrai problème mathématique.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="proj-footer">
+    <a href="/projects/horizon-drone.html" class="footer-link">← Horizon Drone</a>
+    <a href="/portfolio.html#projects" class="footer-link">Retour aux projets →</a>
+  </footer>
+
+  <script type="module" src="/src/project-page.js"></script>
+</body>
+</html>

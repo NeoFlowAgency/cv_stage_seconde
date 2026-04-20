@@ -1,0 +1,139 @@
+- generic [active] [ref=e1]:
+  - navigation:
+    - generic [ref=e2]: NG
+    - generic [ref=e3]:
+      - link "À propos" [ref=e4] [cursor=pointer]:
+        - /url: "#about"
+      - link "Skills" [ref=e5] [cursor=pointer]:
+        - /url: "#skills"
+      - link "Projets" [ref=e6] [cursor=pointer]:
+        - /url: "#projects"
+      - link "Contact" [ref=e7] [cursor=pointer]:
+        - /url: "#contact"
+  - generic [ref=e8]:
+    - generic [ref=e9]: Portfolio · 2026
+    - generic [ref=e10]:
+      - heading "Noakim Grelier" [level=1] [ref=e11]:
+        - generic [ref=e13]: Noakim
+        - generic [ref=e15]: Grelier
+      - generic [ref=e16]:
+        - generic [ref=e17]: Lycéen de Seconde
+        - generic [ref=e18]: ·
+        - generic [ref=e19]: Développeur Full Stack & Maker
+    - generic [ref=e21]: Scroll
+    - generic [ref=e22]: "2026"
+  - generic [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]: À propos
+      - heading "Je construis des choses qui existent." [level=2] [ref=e27]:
+        - text: Je construis des
+        - emphasis [ref=e28]: choses qui existent.
+      - paragraph [ref=e29]: Passionné de code, de hardware et d'intelligence artificielle, je conçois des projets de A à Z — du firmware ESP32 aux interfaces web déployées en production.
+      - paragraph [ref=e30]:
+        - text: En dehors du lycée, je dirige
+        - strong [ref=e31]: Neoflow Agency
+        - text: ", mon projet entrepreneurial autour du développement web et de l'automatisation IA."
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: "0"
+        - generic [ref=e36]: Projets majeurs
+      - generic [ref=e37]:
+        - generic [ref=e38]: "0"
+        - generic [ref=e39]: Technologies maîtrisées
+      - generic [ref=e40]:
+        - generic [ref=e41]: "0"
+        - generic [ref=e42]: "% autodidacte"
+  - generic [ref=e44]:
+    - generic [ref=e45]: Compétences
+    - heading "Mon stack" [level=2] [ref=e46]
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: Web
+        - generic [ref=e50]:
+          - generic [ref=e51]: Next.js
+          - generic [ref=e52]: React
+          - generic [ref=e53]: TypeScript
+          - generic [ref=e54]: Vite
+          - generic [ref=e55]: Tailwind
+      - generic [ref=e56]:
+        - generic [ref=e57]: Backend
+        - generic [ref=e58]:
+          - generic [ref=e59]: Python
+          - generic [ref=e60]: Flask
+          - generic [ref=e61]: Node.js
+          - generic [ref=e62]: Supabase
+          - generic [ref=e63]: PostgreSQL
+      - generic [ref=e64]:
+        - generic [ref=e65]: 3D & Motion
+        - generic [ref=e66]:
+          - generic [ref=e67]: Three.js
+          - generic [ref=e68]: GSAP
+          - generic [ref=e69]: Blender
+      - generic [ref=e70]:
+        - generic [ref=e71]: Hardware & IA
+        - generic [ref=e72]:
+          - generic [ref=e73]: ESP32
+          - generic [ref=e74]: Arduino
+          - generic [ref=e75]: Ollama
+          - generic [ref=e76]: Whisper
+          - generic [ref=e77]: N8N
+  - generic [ref=e79]:
+    - generic [ref=e80]:
+      - generic [ref=e81]: Projets
+      - heading "Ce que j'ai construit" [level=2] [ref=e82]
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: Hardware · IA · Web
+          - heading "NEO Robot" [level=3] [ref=e89]
+          - paragraph [ref=e90]: Assistant IA domestique incarné dans un robot physique ESP32. Whisper pour la reconnaissance vocale, Ollama en local, interface web Next.js en production.
+          - generic [ref=e91]:
+            - generic [ref=e92]: ESP32
+            - generic [ref=e93]: Flask
+            - generic [ref=e94]: Ollama
+            - generic [ref=e95]: Next.js
+            - generic [ref=e96]: Whisper
+        - generic: "01"
+      - generic [ref=e97]:
+        - generic [ref=e99]:
+          - generic [ref=e100]: SaaS · Web App
+          - heading "Neoflow BOS" [level=3] [ref=e101]
+          - paragraph [ref=e102]: Back-office SaaS pour la gestion de magasins de meubles. Gestion du stock, des commandes et des analytics. Déployé en production sur Vercel.
+          - generic [ref=e103]:
+            - generic [ref=e104]: Next.js
+            - generic [ref=e105]: Supabase
+            - generic [ref=e106]: TypeScript
+            - generic [ref=e107]: PostgreSQL
+        - generic: "02"
+      - generic [ref=e108]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: Hardware · Robotique
+          - heading "Bras Robotique" [level=3] [ref=e112]
+          - paragraph [ref=e113]: Bras articulé 5 axes construit depuis zéro. Pièces modélisées sous Blender, servomoteurs SG90, contrôlé via ESP32 et interface web.
+          - generic [ref=e114]:
+            - generic [ref=e115]: ESP32
+            - generic [ref=e116]: Arduino
+            - generic [ref=e117]: Blender
+            - generic [ref=e118]: SG90
+        - generic: "03"
+      - generic [ref=e119]:
+        - generic [ref=e121]:
+          - generic [ref=e122]: Drones · Créatif
+          - heading "Drones" [level=3] [ref=e123]
+          - paragraph [ref=e124]: Photographie aérienne 4K avec DJI Mini 4 Pro et vidéo FPV immersive avec DJI Avata 360. Exploration créative et captation cinématique.
+          - generic [ref=e125]:
+            - generic [ref=e126]: DJI Mini 4 Pro
+            - generic [ref=e127]: Avata 360
+            - generic [ref=e128]: FPV
+        - generic: "04"
+  - generic [ref=e129]:
+    - generic [ref=e130]:
+      - generic [ref=e131]: Contact
+      - heading "Travaillons ensemble." [level=2] [ref=e132]:
+        - generic [ref=e134]: Travaillons
+        - generic [ref=e136]: ensemble.
+      - link "neoflow-agency.cloud ↗" [ref=e137] [cursor=pointer]:
+        - /url: https://neoflow-agency.cloud
+    - generic [ref=e138]:
+      - generic [ref=e139]: © 2026 Noakim Grelier
+      - generic [ref=e140]: Fait avec GSAP & Vite

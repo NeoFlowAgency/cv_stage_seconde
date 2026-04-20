@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Parcours — Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/src/timeline.css" />
+</head>
+<body class="tl-body">
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Overlay pour la transition sortante -->
+  <div id="tl-transition-out"></div>
+
+  <!-- ── Intro ── -->
+  <section class="tl-intro-section">
+    <div class="tl-intro-inner">
+      <span class="tl-intro-label">Vue guidée · Mon parcours</span>
+      <h1 class="tl-intro-title">
+        <div class="tl-title-line"><span class="tl-title-main">Ma passion</span></div>
+        <div class="tl-title-line"><span class="tl-handwrite">ligne par ligne</span></div>
+      </h1>
+      <p class="tl-intro-sub">
+        Chaque virage raconte quelque chose
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Timeline ── -->
+  <section id="timeline" class="tl-section">
+
+    <!-- SVG path zigzag -->
+    <svg class="tl-svg" id="tl-svg" viewBox="0 0 1200 3400" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <!-- Ligne principale -->
+      <path
+        id="tl-path"
+        class="tl-path"
+        d="
+          M 600 60
+          C 600 200 160 230 160 340
+          C 160 455 1040 520 1040 640
+          C 1040 755 160 820 160 940
+          C 160 1055 1040 1120 1040 1240
+          C 1040 1355 160 1420 160 1540
+          C 160 1655 1040 1720 1040 1840
+          C 1040 1955 160 2020 160 2140
+          C 160 2255 1040 2320 1040 2440
+          C 1040 2555 160 2620 160 2740
+          C 160 2840 1040 2895 1040 2980
+          C 1040 3065 600 3115 600 3200
+        "
+        fill="none"
+        stroke="#0A0A0A"
+        stroke-width="3.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+
+      <!-- Dot de départ -->
+      <circle class="tl-dot-start" cx="600" cy="60" r="6" fill="#0A0A0A"/>
+
+      <!-- Dots sur chaque jalon -->
+      <circle class="tl-milestone-dot" cx="160"  cy="340"  r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="1040" cy="640"  r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="160"  cy="940"  r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="1040" cy="1240" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="160"  cy="1540" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="1040" cy="1840" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="160"  cy="2140" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="1040" cy="2440" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="160"  cy="2740" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+      <circle class="tl-milestone-dot" cx="1040" cy="2980" r="8" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="3.5"/>
+
+      <!-- Dot final -->
+      <circle class="tl-dot-end" id="tl-dot-end" cx="600" cy="3200" r="10" fill="#0A0A0A"/>
+    </svg>
+
+    <!-- Jalons -->
+    <div class="tl-items">
+
+      <!-- 1 — gauche — y: 340 -->
+      <div class="tl-item tl-left" data-index="0" style="--tl-y: 340px">
+        <div class="tl-card">
+          <span class="tl-date">5 Avril 2010</span>
+          <h3>Le début.</h3>
+          <p>Naissance à Nantes. Je ne savais pas encore que dans 8 ans j'allais commencer à démonter des machines et en construire.</p>
+        </div>
+      </div>
+
+      <!-- 2 — droite — y: 640 -->
+      <div class="tl-item tl-right" data-index="1" style="--tl-y: 640px">
+        <div class="tl-card">
+          <span class="tl-date">2018 · 8 ans</span>
+          <h3>Premiers circuits.</h3>
+          <p>Mes premiers kits Arduino. Un LED qui clignote, un buzzer qui bipe. L'électronique m'a immédiatement fasciné — comprendre comment les choses fonctionnent de l'intérieur.</p>
+        </div>
+      </div>
+
+      <!-- 3 — gauche — y: 940 -->
+      <div class="tl-item tl-left" data-index="2" style="--tl-y: 940px">
+        <div class="tl-card">
+          <span class="tl-date">2019 – 2023 · Collège</span>
+          <h3>Je démonte tout.</h3>
+          <p>Vieux PC, consoles, téléphones, tout y passe. Je voulais comprendre comment ça marchait à l'intérieur. La curiosité comme mode de vie.</p>
+        </div>
+      </div>
+
+      <!-- 4 — droite — y: 1240 -->
+      <div class="tl-item tl-right" data-index="3" style="--tl-y: 1240px">
+        <div class="tl-card">
+          <span class="tl-date">Juillet 2025</span>
+          <h3>Mon premier PC, de A à Z.</h3>
+          <p>J'ai commandé les pièces une à une et monté mon premier vrai PC. Ce jour-là quelque chose a changé — j'avais un outil puissant entre les mains et les connaissances pour m'en servir.</p>
+        </div>
+      </div>
+
+      <!-- 5 — gauche — y: 1540 -->
+      <div class="tl-item tl-left" data-index="4" style="--tl-y: 1540px">
+        <div class="tl-card">
+          <span class="tl-date">Septembre 2025</span>
+          <h3>Découverte de l'IA & N8N.</h3>
+          <p>YouTube m'a ouvert un monde : les automatisations IA. N8N, des workflows, des agents — tout ça sans vraiment coder. J'ai acheté un VPS et déployé mes premiers automatismes.</p>
+        </div>
+      </div>
+
+      <!-- 6 — droite — y: 1840 -->
+      <div class="tl-item tl-right" data-index="5" style="--tl-y: 1840px">
+        <div class="tl-card">
+          <span class="tl-date">Automne 2025</span>
+          <h3>L'automatisation ne suffit pas seule.</h3>
+          <p>Mes automatisations seules étaient inutiles. Intégrées dans une application, elles devenaient surpuissantes. J'ai commencé à construire ma première web app — une gestion de séances de sport, en deux semaines.</p>
+        </div>
+      </div>
+
+      <!-- 7 — gauche — y: 2140 -->
+      <div class="tl-item tl-left" data-index="6" style="--tl-y: 2140px">
+        <div class="tl-card">
+          <span class="tl-date">Novembre 2025</span>
+          <h3>Claude Code change tout.</h3>
+          <p>J'ai découvert Claude Code. Pour la première fois, je pouvais construire de vraies applications complètes, seul, en quelques heures. Mon niveau a fait un bond.</p>
+        </div>
+      </div>
+
+      <!-- 8 — droite — y: 2440 -->
+      <div class="tl-item tl-right" data-index="7" style="--tl-y: 2440px">
+        <div class="tl-card">
+          <span class="tl-date">Décembre 2025</span>
+          <h3>Neoflow BOS — le lancement.</h3>
+          <p>Avec un ami on se lance. L'idée : un logiciel de gestion pour le magasin de literie de ma belle-mère. Deux mois plus tard, il abandonne. Je continue seul, à 100%.</p>
+        </div>
+      </div>
+
+      <!-- 9 — gauche — y: 2740 -->
+      <div class="tl-item tl-left" data-index="8" style="--tl-y: 2740px">
+        <div class="tl-card">
+          <span class="tl-date">Février 2026</span>
+          <h3>Mon propre Jarvis.</h3>
+          <p>En rangeant ma chambre j'ai retrouvé des composants. En deux semaines : un robot avec tête OLED, servomoteur, IA locale via Ollama. Il me répondait. Il tournait la tête. Il exprimait des émotions.</p>
+        </div>
+      </div>
+
+      <!-- 10 — droite — y: 2980 -->
+      <div class="tl-item tl-right" data-index="9" style="--tl-y: 2980px">
+        <div class="tl-card">
+          <span class="tl-date">Mars 2026</span>
+          <h3>Bras Robotique + Jarvis V2.</h3>
+          <p>J'ai démonté la V1 pour construire plus grand. Un bras robotique sur base OpenClaw + une version améliorée de Jarvis capable de contrôler mon PC. Le projet continue.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Point d'arrivée -->
+    <div class="tl-end-block" style="--tl-y: 3200px">
+      <div class="tl-end-card">
+        <span class="tl-date">Avril 2026 · Maintenant</span>
+        <h3>Neoflow BOS — complet.</h3>
+        <p>Ventes, commandes, livraisons, SAV. Et dedans : <strong>Neo</strong>, une IA agent qui répond aux questions et agit dans l'application comme un employé digital. Le produit fonctionne. Je continue à construire.</p>
+        <div class="tl-end-tags">
+          <span>SaaS B2B</span><span>IA agent</span><span>Next.js</span><span>En prod</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── CTA final ── -->
+  <section class="tl-cta-section">
+    <div class="tl-cta-inner">
+      <p class="tl-cta-label">Tu viens de faire défiler toute ma vie.</p>
+      <h2 class="tl-cta-title">
+        <span class="tl-cta-line">Prêt à voir</span>
+        <span class="tl-cta-line">le portfolio.</span>
+      </h2>
+      <div class="tl-cta-btn-wrap">
+        <button id="tl-enter-btn" class="tl-enter-btn">
+          Entrer dans le portfolio
+          <span class="tl-btn-circle"></span>
+        </button>
+      </div>
+    </div>
+    <div class="tl-cta-spacer"></div>
+  </section>
+
+  <script type="module" src="/src/timeline.js"></script>
+</body>
+</html>

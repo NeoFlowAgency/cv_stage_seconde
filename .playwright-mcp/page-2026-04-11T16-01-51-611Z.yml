@@ -1,0 +1,176 @@
+- generic [active] [ref=e1]:
+  - navigation:
+    - generic [ref=e2]: NG
+    - generic [ref=e3]:
+      - link "À propos" [ref=e4]:
+        - /url: "#about"
+      - link "Approche" [ref=e5]:
+        - /url: "#skills"
+      - link "Projets" [ref=e6]:
+        - /url: "#projects"
+      - link "Contact" [ref=e7]:
+        - /url: "#contact"
+  - generic [ref=e8]:
+    - generic [ref=e9]: Portfolio · 2026
+    - generic [ref=e10]:
+      - heading "Noakim Grelier" [level=1] [ref=e11]:
+        - generic [ref=e13]: Noakim
+        - generic [ref=e15]: Grelier
+      - generic [ref=e16]:
+        - generic [ref=e17]: 16 ans · Seconde
+        - generic [ref=e18]: ·
+        - generic [ref=e19]: Builder & Maker
+    - generic [ref=e21]: Scroll
+    - generic [ref=e22]: "2026"
+  - img [ref=e24]
+  - generic [ref=e26]:
+    - generic [ref=e27]:
+      - generic [ref=e28]: À propos
+      - heading "Je ne code pas. Je construis." [level=2] [ref=e29]:
+        - generic [ref=e31]: Je
+        - generic [ref=e33]: ne
+        - generic [ref=e35]: code
+        - generic [ref=e37]: pas.
+        - emphasis [ref=e38]:
+          - generic [ref=e40]: Je
+          - generic [ref=e42]: construis.
+      - paragraph [ref=e43]: "J'ai 16 ans et je crée des projets réels — des robots, des SaaS, des automatisations — en utilisant l'IA comme outil principal. Pas de bullshit : je ne suis pas développeur, je suis builder."
+      - paragraph [ref=e44]:
+        - text: Je lance
+        - strong [ref=e45]: Neoflow Agency
+        - text: ", je construis"
+        - strong [ref=e46]: Neoflow BOS
+        - text: mon premier SaaS B2B, et j'explore la robotique, les drones et l'IA par passion. Curieux, compétent, et probablement en avance sur la plupart des gens de mon âge.
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e50]: "0"
+        - generic [ref=e51]: Projets actifs
+      - generic [ref=e52]:
+        - generic [ref=e53]: "0"
+        - generic [ref=e54]: Ans
+      - generic [ref=e55]:
+        - generic [ref=e56]: "0"
+        - generic [ref=e57]: "% autodidacte"
+  - img [ref=e59]
+  - generic [ref=e61]:
+    - generic [ref=e62]: Mon approche
+    - heading "Ce que je maîtrise" [level=2] [ref=e63]:
+      - generic [ref=e65]: Ce
+      - generic [ref=e67]: que
+      - generic [ref=e69]: je
+      - generic [ref=e71]: maîtrise
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: IA & Automatisation
+        - generic [ref=e75]:
+          - generic [ref=e76]: IA générative
+          - generic [ref=e77]: Prompt engineering
+          - generic [ref=e78]: N8N
+          - generic [ref=e79]: Automatisation
+          - generic [ref=e80]: Workflows IA
+      - generic [ref=e81]:
+        - generic [ref=e82]: Création & Build
+        - generic [ref=e83]:
+          - generic [ref=e84]: Vision produit
+          - generic [ref=e85]: No-code / Low-code
+          - generic [ref=e86]: Vibe coding
+          - generic [ref=e87]: Prototypage
+      - generic [ref=e88]:
+        - generic [ref=e89]: Hardware & Physique
+        - generic [ref=e90]:
+          - generic [ref=e91]: ESP32
+          - generic [ref=e92]: Arduino
+          - generic [ref=e93]: Robotique
+          - generic [ref=e94]: Impression 3D
+      - generic [ref=e95]:
+        - generic [ref=e96]: Entrepreneuriat
+        - generic [ref=e97]:
+          - generic [ref=e98]: Lancement produit
+          - generic [ref=e99]: SaaS B2B
+          - generic [ref=e100]: Drones
+          - generic [ref=e101]: Créatif
+  - img [ref=e103]
+  - generic [ref=e105]:
+    - generic [ref=e106]:
+      - generic [ref=e107]: Projets
+      - heading "Ce que j'ai construit" [level=2] [ref=e108]
+    - generic [ref=e110]: 01 / 05
+    - generic [ref=e112]:
+      - link "SaaS B2B · En développement Neoflow BOS Mon premier SaaS — back-office pour la gestion de magasins de meubles. Construit avec l'IA, pensé pour le marché réel. SaaS B2B IA Vibe coding Voir le projet → 01" [ref=e113]:
+        - /url: /projects/neoflow-bos.html
+        - generic [ref=e114]:
+          - generic [ref=e115]: SaaS B2B · En développement
+          - heading "Neoflow BOS" [level=3] [ref=e116]
+          - paragraph [ref=e117]: Mon premier SaaS — back-office pour la gestion de magasins de meubles. Construit avec l'IA, pensé pour le marché réel.
+          - generic [ref=e118]:
+            - generic [ref=e119]: SaaS
+            - generic [ref=e120]: B2B
+            - generic [ref=e121]: IA
+            - generic [ref=e122]: Vibe coding
+        - generic [ref=e123]: Voir le projet →
+        - generic: "01"
+      - link "Agence · En lancement Neoflow Agency Mon agence en cours de lancement. Développement web, automatisation IA et solutions sur-mesure pour les entrepreneurs. Agence Web Automatisation Voir le projet → 02" [ref=e124]:
+        - /url: /projects/neoflow-agency.html
+        - generic [ref=e125]:
+          - generic [ref=e126]: Agence · En lancement
+          - heading "Neoflow Agency" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Mon agence en cours de lancement. Développement web, automatisation IA et solutions sur-mesure pour les entrepreneurs.
+          - generic [ref=e129]:
+            - generic [ref=e130]: Agence
+            - generic [ref=e131]: Web
+            - generic [ref=e132]: Automatisation
+        - generic [ref=e133]: Voir le projet →
+        - generic: "02"
+      - link "IA · Hardware · Passion My Own Jarvis Un assistant IA domestique incarné dans un robot physique. Commandes vocales, réponses en local avec Ollama, expressions OLED. ESP32 Ollama Whisper Robot Voir le projet → 03" [ref=e134]:
+        - /url: /projects/jarvis.html
+        - generic [ref=e135]:
+          - generic [ref=e136]: IA · Hardware · Passion
+          - heading "My Own Jarvis" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Un assistant IA domestique incarné dans un robot physique. Commandes vocales, réponses en local avec Ollama, expressions OLED.
+          - generic [ref=e139]:
+            - generic [ref=e140]: ESP32
+            - generic [ref=e141]: Ollama
+            - generic [ref=e142]: Whisper
+            - generic [ref=e143]: Robot
+        - generic [ref=e144]: Voir le projet →
+        - generic: "03"
+      - link "Drones · Vidéo · Créatif Horizon Drone Creation Captation vidéo aérienne pour événements sportifs et immobilier. DJI Mini 4 Pro pour la stabilité, Avata 360 pour le FPV immersif. DJI Mini 4 Pro Avata 360 FPV Voir le projet → 04" [ref=e145]:
+        - /url: /projects/horizon-drone.html
+        - generic [ref=e146]:
+          - generic [ref=e147]: Drones · Vidéo · Créatif
+          - heading "Horizon Drone Creation" [level=3] [ref=e148]
+          - paragraph [ref=e149]: Captation vidéo aérienne pour événements sportifs et immobilier. DJI Mini 4 Pro pour la stabilité, Avata 360 pour le FPV immersif.
+          - generic [ref=e150]:
+            - generic [ref=e151]: DJI Mini 4 Pro
+            - generic [ref=e152]: Avata 360
+            - generic [ref=e153]: FPV
+        - generic [ref=e154]: Voir le projet →
+        - generic: "04"
+      - link "Hardware · Robotique · Passion Bras Robotique Bras articulé construit depuis zéro, connecté à mon OpenClaw. Servomoteurs SG90, contrôle via ESP32 et interface web. ESP32 OpenClaw SG90 Arduino Voir le projet → 05" [ref=e155]:
+        - /url: /projects/bras-robotique.html
+        - generic [ref=e156]:
+          - generic [ref=e157]: Hardware · Robotique · Passion
+          - heading "Bras Robotique" [level=3] [ref=e158]
+          - paragraph [ref=e159]: Bras articulé construit depuis zéro, connecté à mon OpenClaw. Servomoteurs SG90, contrôle via ESP32 et interface web.
+          - generic [ref=e160]:
+            - generic [ref=e161]: ESP32
+            - generic [ref=e162]: OpenClaw
+            - generic [ref=e163]: SG90
+            - generic [ref=e164]: Arduino
+        - generic [ref=e165]: Voir le projet →
+        - generic: "05"
+  - img [ref=e167]
+  - generic [ref=e168]:
+    - generic [ref=e169]:
+      - generic [ref=e170]: Contact
+      - heading "Travaillons ensemble." [level=2] [ref=e171]:
+        - generic [ref=e173]: Travaillons
+        - generic [ref=e175]: ensemble.
+      - generic [ref=e176]:
+        - link "gnoakim05@gmail.com" [ref=e177]:
+          - /url: mailto:gnoakim05@gmail.com
+        - link "github.com/NoakimG" [ref=e178]:
+          - /url: https://github.com/NoakimG
+    - generic [ref=e179]:
+      - generic [ref=e180]: © 2026 Noakim Grelier
+      - generic [ref=e181]: Fait avec IA & GSAP

@@ -3,59 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Noakim Grelier — Portfolio 3D</title>
+  <title>Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/src/splash.css" />
 </head>
-<body>
-  <canvas id="cv-canvas"></canvas>
+<body class="splash-body">
 
-  <div id="loader">
-    <div id="loader-bar"><div id="loader-progress"></div></div>
-    <p id="loader-text">Chargement...</p>
-  </div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
 
-  <div id="intro-overlay">
-    <p>Explore mon bureau — clique sur les objets</p>
-  </div>
+  <main class="splash-main">
+    <p class="splash-label">Mon Portfolio</p>
 
-  <div id="mobile-warning">
-    <p>🖥️ Ce site est conçu pour desktop.<br>Ouvre-le sur un ordinateur.</p>
-  </div>
+    <h1 class="splash-name">
+      <div class="splash-line"><span class="splash-word">Noakim</span></div>
+      <div class="splash-line"><span class="splash-word">Grelier</span></div>
+    </h1>
 
-  <button id="theme-toggle" aria-label="Toggle jour/nuit">☀️</button>
-
-  <aside id="side-panel">
-    <button id="panel-close">✕</button>
-    <div id="panel-content"></div>
-  </aside>
-
-  <div id="browser-overlay" class="hidden">
-    <div id="fake-browser">
-      <div id="browser-titlebar">
-        <div class="traffic-lights">
-          <span class="tl red" id="browser-close"></span>
-          <span class="tl orange"></span>
-          <span class="tl green"></span>
-        </div>
-        <span id="browser-title">Noakim's Portfolio Browser</span>
-      </div>
-      <div id="browser-tabs"></div>
-      <div id="browser-addressbar">
-        <button id="browser-back">←</button>
-        <button id="browser-forward">→</button>
-        <button id="browser-reload">↺</button>
-        <input id="browser-url" type="text" readonly />
-      </div>
-      <div id="browser-content">
-        <iframe id="browser-iframe" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
-        <div id="browser-blocked" class="hidden">
-          <p>Ce site ne peut pas être affiché dans un cadre.</p>
-          <button id="browser-open-external">Ouvrir dans un nouvel onglet →</button>
-        </div>
-      </div>
+    <div class="splash-btns">
+      <a href="/portfolio.html" class="sbtn sbtn-light">Vue classique</a>
+      <a href="/timeline.html"  class="sbtn sbtn-dark">Vue guidée</a>
     </div>
-  </div>
+  </main>
 
-  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/splash.js"></script>
 </body>
 </html>

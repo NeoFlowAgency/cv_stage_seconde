@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neoflow BOS — Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"/>
+  <link rel="stylesheet" href="/src/project.css"/>
+</head>
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+  <nav id="nav">
+    <a class="nav-logo" href="/">← NG</a>
+    <div class="nav-links">
+      <a href="/portfolio.html#projects">Projets</a>
+      <a href="/portfolio.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="proj-hero">
+    <div class="proj-hero-inner">
+      <span class="proj-category">SaaS B2B · En production</span>
+      <h1 class="proj-title">Neoflow BOS</h1>
+      <p class="proj-lead">Back-office complet pour magasins de literie — construit seul en 4 mois, déployé en production depuis avril 2026. Inclut Neo, une IA agent qui agit dans l'application.</p>
+      <div class="proj-meta">
+        <div class="proj-meta-item"><span class="proj-meta-label">Démarrage</span><span class="proj-meta-value">Décembre 2025</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Équipe</span><span class="proj-meta-value">Solo (depuis fév. 2026)</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Stack</span><span class="proj-meta-value">React · Supabase · Stripe</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Statut</span><span class="proj-meta-value">En production ✓</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="proj-illo-banner">
+    <svg viewBox="0 0 640 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="8" width="400" height="164" rx="8" stroke="#0A0A0A" stroke-width="1.5" fill="white"/>
+      <rect x="0" y="8" width="400" height="30" rx="8" fill="#0A0A0A" opacity="0.05"/>
+      <circle cx="16" cy="23" r="4" fill="#0A0A0A" opacity="0.2"/>
+      <circle cx="29" cy="23" r="4" fill="#0A0A0A" opacity="0.2"/>
+      <circle cx="42" cy="23" r="4" fill="#0A0A0A" opacity="0.2"/>
+      <rect x="12" y="50" width="86" height="48" rx="5" stroke="#0A0A0A" stroke-width="1" opacity="0.25"/>
+      <line x1="20" y1="66" x2="58" y2="66" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      <line x1="20" y1="78" x2="48" y2="78" stroke="#0A0A0A" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+      <rect x="110" y="50" width="86" height="48" rx="5" stroke="#0A0A0A" stroke-width="1" opacity="0.25"/>
+      <line x1="118" y1="66" x2="156" y2="66" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      <line x1="118" y1="78" x2="146" y2="78" stroke="#0A0A0A" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+      <rect x="208" y="50" width="86" height="48" rx="5" stroke="#0A0A0A" stroke-width="1" opacity="0.25"/>
+      <line x1="216" y1="66" x2="254" y2="66" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      <line x1="216" y1="78" x2="244" y2="78" stroke="#0A0A0A" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+      <rect x="12" y="110" width="180" height="54" rx="5" stroke="#0A0A0A" stroke-width="1" opacity="0.25"/>
+      <rect x="22" y="150" width="10" height="7" rx="1" fill="#0A0A0A" opacity="0.15"/>
+      <rect x="40" y="142" width="10" height="15" rx="1" fill="#0A0A0A" opacity="0.15"/>
+      <rect x="58" y="147" width="10" height="10" rx="1" fill="#0A0A0A" opacity="0.15"/>
+      <rect x="76" y="136" width="10" height="21" rx="1" fill="#0A0A0A" opacity="0.2"/>
+      <rect x="94" y="143" width="10" height="14" rx="1" fill="#0A0A0A" opacity="0.15"/>
+      <rect x="112" y="130" width="10" height="27" rx="1" fill="#0A0A0A" opacity="0.2"/>
+      <rect x="130" y="140" width="10" height="17" rx="1" fill="#0A0A0A" opacity="0.15"/>
+      <rect x="206" y="110" width="180" height="54" rx="5" stroke="#0A0A0A" stroke-width="1" opacity="0.25"/>
+      <line x1="214" y1="124" x2="378" y2="124" stroke="#0A0A0A" stroke-width="1" opacity="0.1"/>
+      <line x1="214" y1="136" x2="378" y2="136" stroke="#0A0A0A" stroke-width="1" opacity="0.08"/>
+      <line x1="214" y1="148" x2="378" y2="148" stroke="#0A0A0A" stroke-width="1" opacity="0.08"/>
+      <line x1="214" y1="160" x2="378" y2="160" stroke="#0A0A0A" stroke-width="1" opacity="0.08"/>
+      <!-- NEO panel -->
+      <rect x="420" y="8" width="210" height="164" rx="10" stroke="#0A0A0A" stroke-width="1.5"/>
+      <rect x="428" y="16" width="60" height="8" rx="2" fill="#0A0A0A" opacity="0.12"/>
+      <rect x="428" y="34" width="190" height="22" rx="4" fill="#0A0A0A" opacity="0.06"/>
+      <rect x="428" y="64" width="190" height="22" rx="4" fill="#0A0A0A" opacity="0.06"/>
+      <rect x="436" y="96"  width="140" height="32" rx="8" stroke="#0A0A0A" stroke-width="1" opacity="0.2"/>
+      <line x1="446" y1="108" x2="532" y2="108" stroke="#0A0A0A" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+      <line x1="446" y1="120" x2="516" y2="120" stroke="#0A0A0A" stroke-width="1" stroke-linecap="round" opacity="0.18"/>
+      <rect x="428" y="140" width="194" height="22" rx="4" fill="#0A0A0A" opacity="0.06"/>
+      <text x="610" y="180" font-family="monospace" font-size="9" fill="#0A0A0A" opacity="0.25" text-anchor="end">NEO IA · React 19 · Supabase</text>
+    </svg>
+  </div>
+
+  <main class="proj-content">
+
+    <section class="proj-block">
+      <span class="proj-block-label">Contexte</span>
+      <h2>Un vrai problème, une vraie solution.</h2>
+      <p>Ma belle-mère a un magasin de literie. Quand j'ai vu sa gestion — fichiers Excel, post-its, appels pour suivre les commandes — j'ai eu une idée. En décembre 2025, avec un ami on se lance. Deux mois plus tard il abandonne. Je continue seul, à 100%.</p>
+      <p>Aujourd'hui Neoflow BOS est un vrai back-office fonctionnel : ventes, commandes, livraisons, SAV, stock, facturation — et <strong>Neo</strong>, une IA agent capable d'agir dans l'application comme un employé digital.</p>
+    </section>
+
+    <!-- Stats réelles -->
+    <section class="proj-block">
+      <span class="proj-block-label">En chiffres</span>
+      <h2>Ce que représente ce projet.</h2>
+      <div class="proj-stats-grid">
+        <div class="proj-stat">
+          <span class="proj-stat-number">50 000+</span>
+          <span class="proj-stat-label">Lignes de code</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">44</span>
+          <span class="proj-stat-label">Pages / vues</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">13</span>
+          <span class="proj-stat-label">Fonctions cloud</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">143</span>
+          <span class="proj-stat-label">Commits Git</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">4 mois</span>
+          <span class="proj-stat-label">Dev solo</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">0</span>
+          <span class="proj-stat-label">Expérience React avant</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Fonctionnalités</span>
+      <h2>Ce que fait le produit.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="8" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M4 14h28" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="21" x2="18" y2="21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Ventes & Commandes</h3>
+          <p>Cycle complet de la commande à la livraison, statuts, historique client, génération PDF des devis et factures.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4L32 12v12L18 32 4 24V12L18 4z" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Stock & Livraisons</h3>
+          <p>Inventaire temps réel, alertes de rupture, suivi des livraisons avec carte interactive (Leaflet).</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M18 10v8l5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>SAV & Notifications</h3>
+          <p>Tickets SAV, notifications multi-canal : email, push, Telegram. Tout via Supabase Edge Functions.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><circle cx="14" cy="14" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M19 19l9 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M11 14h6M14 11v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Neo — IA agent</h3>
+          <p>Chat IA qui répond ET agit : crée commandes, cherche clients, met à jour le stock en temps réel.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="6" width="28" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M4 14h28" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><line x1="10" y1="22" x2="14" y2="22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="10" y1="27" x2="26" y2="27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/></svg>
+          <h3>Facturation Stripe</h3>
+          <p>Abonnements SaaS via Stripe — checkout, webhooks, portail client. Facturation automatique.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M8 30c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="28" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M32 22c-1-2.5-3.5-4-6-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Multi-utilisateurs</h3>
+          <p>Système d'invitations, rôles et permissions. Plusieurs employés sur le même compte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Stack technique</span>
+      <h2>Comment c'est construit.</h2>
+      <p>Construit avec Claude Code comme partenaire principal. Zéro expérience React avant de commencer — tout appris en construisant.</p>
+      <div class="proj-tags">
+        <span>React 19</span><span>Vite</span><span>TypeScript</span>
+        <span>Tailwind CSS v4</span><span>Supabase</span><span>PostgreSQL</span>
+        <span>Supabase Edge Functions</span><span>Stripe</span><span>Recharts</span>
+        <span>Leaflet</span><span>Vitest</span><span>Claude Code</span>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Ce que j'ai appris</span>
+      <h2>Les vraies leçons.</h2>
+      <ul class="learned-list">
+        <li>Persévérer seul quand un associé abandonne — c'est souvent là que tout commence vraiment.</li>
+        <li>Construire un vrai agent IA qui appelle des fonctions dans une app — pas juste répondre à des questions.</li>
+        <li>La différence entre "ça marche sur ma machine" et "c'est utilisable par quelqu'un d'autre".</li>
+        <li>Intégrer Stripe de A à Z — webhooks, gestion des états d'abonnement, portail client.</li>
+      </ul>
+    </section>
+
+    <!-- Démo -->
+    <section class="proj-block">
+      <span class="proj-block-label">Démo live</span>
+      <h2>Essaie l'application maintenant.</h2>
+      <p>Un compte démo est disponible. Connecte-toi avec les identifiants ci-dessous pour explorer toutes les fonctionnalités en conditions réelles.</p>
+      <div class="demo-credentials">
+        <div class="demo-field">
+          <span class="demo-field-label">Email</span>
+          <span class="demo-field-value">contacte.neoflowbos@gmail.com</span>
+        </div>
+        <div class="demo-field">
+          <span class="demo-field-label">Mot de passe</span>
+          <span class="demo-field-value">NFAgency.05</span>
+        </div>
+      </div>
+      <div class="proj-cta">
+        <a href="https://bos.neoflow-agency.cloud" target="_blank" rel="noopener" class="btn-primary">Accéder à la démo →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="proj-footer">
+    <a href="/portfolio.html#projects" class="footer-link">← Retour aux projets</a>
+    <a href="/projects/neoflow-agency.html" class="footer-link">Neoflow Agency →</a>
+  </footer>
+
+  <script type="module" src="/src/project-page.js"></script>
+</body>
+</html>

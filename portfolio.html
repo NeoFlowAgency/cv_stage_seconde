@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noakim Grelier — Builder & Maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- Overlay de transition (arrivée depuis timeline) -->
+  <div id="transition-overlay"></div>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+
+  <div id="bg-anim" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <nav id="nav">
+    <a class="nav-logo" href="/" style="text-decoration:none;color:inherit;cursor:none">NG</a>
+    <div class="nav-links">
+      <a href="#about">À propos</a>
+      <a href="#skills">Approche</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <div class="hero-label">Portfolio · 2026</div>
+    <div class="hero-content">
+      <h1 class="hero-name">
+        <div class="name-line"><span class="word">Noakim</span></div>
+        <div class="name-line"><span class="word">Grelier</span></div>
+      </h1>
+      <p class="hero-sub-row">Lycéen de seconde · 16 ans · Builder, maker et entrepreneur</p>
+    </div>
+    <div class="hero-year">2026</div>
+    <div class="hero-deco"></div>
+  </section>
+
+  <!-- ═══════════ MARQUEE ═══════════ -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Builder</span><span class="mq-dot">·</span>
+      <span>Maker</span><span class="mq-dot">·</span>
+      <span>IA générative</span><span class="mq-dot">·</span>
+      <span>N8N</span><span class="mq-dot">·</span>
+      <span>Robotique</span><span class="mq-dot">·</span>
+      <span>SaaS B2B</span><span class="mq-dot">·</span>
+      <span>Drones FPV</span><span class="mq-dot">·</span>
+      <span>Automatisation</span><span class="mq-dot">·</span>
+      <span>Entrepreneuriat</span><span class="mq-dot">·</span>
+      <span>Neoflow Agency</span><span class="mq-dot">·</span>
+      <!-- dupliqué pour boucle infinie -->
+      <span>Builder</span><span class="mq-dot">·</span>
+      <span>Maker</span><span class="mq-dot">·</span>
+      <span>IA générative</span><span class="mq-dot">·</span>
+      <span>N8N</span><span class="mq-dot">·</span>
+      <span>Robotique</span><span class="mq-dot">·</span>
+      <span>SaaS B2B</span><span class="mq-dot">·</span>
+      <span>Drones FPV</span><span class="mq-dot">·</span>
+      <span>Automatisation</span><span class="mq-dot">·</span>
+      <span>Entrepreneuriat</span><span class="mq-dot">·</span>
+      <span>Neoflow Agency</span><span class="mq-dot">·</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about">
+    <div class="about-top">
+      <div class="about-left">
+        <span class="section-label">À propos</span>
+        <h2 class="about-heading">
+          Je ne code pas.<br>
+          <em>Je construis.</em>
+        </h2>
+        <p class="about-text">
+          J'ai 16 ans. Depuis mes 8 ans j'ai démonté des ordinateurs, soudé des composants,
+          construit des robots. Je ne suis pas développeur — je suis builder. L'IA est mon outil
+          principal, Claude Code est mon partenaire de build.
+        </p>
+        <p class="about-text">
+          En décembre 2025 j'ai lancé <strong>Neoflow Agency</strong> et commencé à construire
+          <strong>Neoflow BOS</strong>, mon premier SaaS B2B. Quelques mois plus tard le produit
+          est fonctionnel, complet, et embarque une IA agent — <strong>Neo</strong> — capable
+          d'agir dans l'application comme un employé digital.
+        </p>
+        <p class="about-text">
+          En parallèle : robotique, drones FPV, et un Jarvis personnel que je construis
+          depuis zéro. Curieux, autonome, et probablement en avance sur la plupart des gens
+          de mon âge.
+        </p>
+      </div>
+      <div class="about-right">
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="5" data-suffix="+">0</span>
+            <span class="stat-label">Projets actifs</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="16" data-suffix=" ans">0</span>
+            <span class="stat-label">Âge</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="100" data-suffix="%">0</span>
+            <span class="stat-label">Autodidacte</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Méthode de travail -->
+    <div class="about-method">
+      <div class="method-item">
+        <span class="method-num">01</span>
+        <h3>Je comprends le problème</h3>
+        <p>Avant de construire quoi que ce soit, je passe du temps à identifier le vrai besoin — pas le besoin apparent.</p>
+      </div>
+      <div class="method-item">
+        <span class="method-num">02</span>
+        <h3>J'utilise les bons outils</h3>
+        <p>L'IA, N8N, les frameworks modernes — je choisis ce qui permet d'aller le plus vite sans sacrifier la qualité.</p>
+      </div>
+      <div class="method-item">
+        <span class="method-num">03</span>
+        <h3>Je livre du réel</h3>
+        <p>Pas des maquettes, pas des concepts. Des produits qui fonctionnent et qu'on peut utiliser maintenant.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"><svg viewBox="0 0 1200 2" preserveAspectRatio="none"><line class="draw-line" x1="0" y1="1" x2="1200" y2="1"/></svg></div>
+
+  <!-- ═══════════ COMPÉTENCES ═══════════ -->
+  <section id="skills">
+    <div class="skills-inner">
+      <div class="skills-header skills-header--simple">
+        <span class="section-label">Compétences</span>
+        <h2 class="skills-heading">Ce que je maîtrise</h2>
+        <p class="skills-intro-sub">
+          Pas le code au sens classique — les outils qui permettent de construire
+          vite, bien, et seul.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <span class="group-label">
+            <svg class="skill-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 1v3M10 16v3M1 10h3M16 10h3M3.22 3.22l2.12 2.12M14.66 14.66l2.12 2.12M3.22 16.78l2.12-2.12M14.66 5.34l2.12-2.12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            IA &amp; Automatisation
+          </span>
+          <div class="skill-tags">
+            <span class="tag">IA générative</span>
+            <span class="tag">Prompt engineering</span>
+            <span class="tag">N8N</span>
+            <span class="tag">Automatisation</span>
+            <span class="tag">Workflows IA</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="group-label">
+            <svg class="skill-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 17l4-4m0 0l7-7-3-3-7 7 3 3zm4-4l2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="13" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+            Création &amp; Build
+          </span>
+          <div class="skill-tags">
+            <span class="tag">Vision produit</span>
+            <span class="tag">No-code / Low-code</span>
+            <span class="tag">Vibe coding</span>
+            <span class="tag">Prototypage rapide</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="group-label">
+            <svg class="skill-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="5" y="5" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Hardware &amp; Physique
+          </span>
+          <div class="skill-tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Robotique</span>
+            <span class="tag">Impression 3D</span>
+            <span class="tag">Électronique</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="group-label">
+            <svg class="skill-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2L12.5 7.5H18L13.5 11L15.5 17L10 13.5L4.5 17L6.5 11L2 7.5H7.5L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            Entrepreneuriat
+          </span>
+          <div class="skill-tags">
+            <span class="tag">Lancement produit</span>
+            <span class="tag">SaaS B2B</span>
+            <span class="tag">Drones</span>
+            <span class="tag">Créatif</span>
+            <span class="tag">Autonomie</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Citation -->
+      <blockquote class="skills-quote">
+        <p class="quote-text">« La meilleure façon de prédire le futur, c'est de l'inventer. »</p>
+        <cite class="quote-author">— Alan Kay, informaticien, inventeur de la programmation orientée objet</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <div class="section-divider"><svg viewBox="0 0 1200 2" preserveAspectRatio="none"><line class="draw-line" x1="0" y1="1" x2="1200" y2="1"/></svg></div>
+
+  <!-- ═══════════ PROJECTS ═══════════ -->
+  <section id="projects">
+    <div class="projects-header">
+      <span class="section-label">Projets</span>
+      <h2 class="projects-heading">Ce que j'ai construit</h2>
+    </div>
+    <div class="projects-progress-bar"><div class="projects-progress-fill"></div></div>
+    <div class="projects-counter"><span id="card-current">01</span><span class="counter-sep"> / </span><span class="counter-total">04</span></div>
+    <div class="projects-track-wrap">
+      <div class="projects-track">
+
+        <a class="project-card" href="/projects/neoflow-bos.html" data-accent="#0A0A0A">
+          <div class="card-top-bar"></div>
+          <div class="card-body">
+            <span class="card-category">SaaS B2B · En développement</span>
+            <h3>Neoflow BOS</h3>
+            <p>Mon premier SaaS — back-office complet pour magasins de literie. Construit avec l'IA, fonctionnel depuis avril 2026. Inclut <strong>Neo</strong>, une IA agent intégrée.</p>
+            <ul class="card-points">
+              <li>Ventes, commandes, livraisons, SAV</li>
+              <li>Neo — IA agent qui agit dans l'app</li>
+              <li>Multi-utilisateurs & rôles</li>
+            </ul>
+            <div class="card-tags">
+              <span>SaaS</span><span>B2B</span><span>IA agent</span><span>Next.js</span>
+            </div>
+          </div>
+          <div class="card-cta">Voir le projet →</div>
+          <div class="card-number">01</div>
+        </a>
+
+        <a class="project-card" href="/projects/neoflow-agency.html" data-accent="#0A0A0A">
+          <div class="card-top-bar"></div>
+          <div class="card-body">
+            <span class="card-category">Agence · En lancement</span>
+            <h3>Neoflow Agency</h3>
+            <p>Mon agence en cours de lancement. Développement web, automatisation IA et solutions sur-mesure pour les entrepreneurs.</p>
+            <ul class="card-points">
+              <li>Développement web sur-mesure</li>
+              <li>Automatisation & workflows IA</li>
+              <li>Livraison rapide grâce aux outils modernes</li>
+            </ul>
+            <div class="card-tags">
+              <span>Agence</span><span>Web</span><span>Automatisation</span>
+            </div>
+          </div>
+          <div class="card-cta">Voir le projet →</div>
+          <div class="card-number">02</div>
+        </a>
+
+        <a class="project-card" href="/projects/jarvis.html" data-accent="#0A0A0A">
+          <div class="card-top-bar"></div>
+          <div class="card-body">
+            <span class="card-category">IA · Hardware · En cours</span>
+            <h3>My Own Jarvis</h3>
+            <p>Assistant IA incarné dans un robot physique. V1 fonctionnelle (ESP32 + OLED + IA locale). V2 en cours : bras robotique 5 axes intégré + contrôle PC.</p>
+            <ul class="card-points">
+              <li>IA 100% locale — Whisper, Ollama, Piper TTS</li>
+              <li>1 695L Python + 979L Arduino</li>
+              <li>V2 : bras OpenClaw 5 axes + Jarvis V2</li>
+            </ul>
+            <div class="card-tags">
+              <span>ESP32</span><span>Ollama</span><span>Flask</span><span>OpenClaw</span>
+            </div>
+          </div>
+          <div class="card-cta">Voir le projet →</div>
+          <div class="card-number">03</div>
+        </a>
+
+        <a class="project-card" href="/projects/horizon-drone.html" data-accent="#0A0A0A">
+          <div class="card-top-bar"></div>
+          <div class="card-body">
+            <span class="card-category">Drones · Vidéo · Créatif</span>
+            <h3>Horizon Drone Creation</h3>
+            <p>Captation vidéo aérienne pour événements sportifs et immobilier. DJI Mini 4 Pro pour la stabilité 4K, Avata 360 pour le FPV immersif.</p>
+            <ul class="card-points">
+              <li>Événements sportifs</li>
+              <li>Prochainement : immobilier</li>
+              <li>FPV cinématique avec l'Avata 360</li>
+            </ul>
+            <div class="card-tags">
+              <span>DJI Mini 4 Pro</span><span>Avata 360</span><span>FPV</span>
+            </div>
+          </div>
+          <div class="card-cta">Voir le projet →</div>
+          <div class="card-number">04</div>
+        </a>
+
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"><svg viewBox="0 0 1200 2" preserveAspectRatio="none"><line class="draw-line" x1="0" y1="1" x2="1200" y2="1"/></svg></div>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact">
+    <!-- Déco : flèche diagonale en arrière-plan -->
+    <div class="contact-illo" aria-hidden="true">
+      <svg viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 40 220 L 220 40" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
+        <path d="M 180 40 L 220 40 L 220 80" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.18"/>
+        <circle cx="220" cy="40" r="6" fill="white" opacity="0.18"/>
+        <!-- lignes parallèles -->
+        <path d="M 60 220 L 220 60"  stroke="white" stroke-width="1" opacity="0.06"/>
+        <path d="M 80 220 L 220 80"  stroke="white" stroke-width="1" opacity="0.06"/>
+        <path d="M 20 200 L 200 20"  stroke="white" stroke-width="1" opacity="0.06"/>
+      </svg>
+    </div>
+    <div class="contact-inner">
+      <span class="section-label light">Contact</span>
+      <h2 class="contact-heading">
+        <div class="ch-line-wrap"><span class="ch-line">Stage de</span></div>
+        <div class="ch-line-wrap"><span class="ch-line">Seconde.</span></div>
+      </h2>
+      <p class="contact-sub">
+        16 ans, autodidacte, 5 projets réels. Disponible du 15 au 26 juin.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:gnoakim05@gmail.com" class="contact-link">
+          gnoakim05@gmail.com ↗
+        </a>
+        <a href="https://github.com/NeoFlowAgency" class="contact-link" target="_blank" rel="noopener">
+          github.com/NoakimGreller ↗
+        </a>
+      </div>
+    </div>
+    <div class="contact-footer">
+      <span>© 2026 Noakim Grelier</span>
+      <span>Fait avec IA & GSAP</span>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

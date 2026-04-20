@@ -1,0 +1,362 @@
+/* ══════════════════════════════════════════
+   TIMELINE — styles pour timeline.html
+   ══════════════════════════════════════════ */
+
+.tl-body {
+  background: #FAFAFA;
+  color: #0A0A0A;
+  cursor: none;
+  overflow-x: hidden;
+}
+
+/* ── Intro ───────────────────────────────── */
+.tl-intro-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 48px;
+  position: relative;
+}
+
+.tl-intro-inner {
+  max-width: 800px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.tl-intro-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #707070;
+  margin-bottom: 32px;
+}
+
+.tl-intro-title {
+  font-family: 'Syne', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(56px, 9vw, 120px);
+  line-height: 0.98;
+  letter-spacing: -3px;
+  margin-bottom: 32px;
+}
+
+.tl-title-line {
+  overflow: hidden;
+  display: block;
+}
+
+.tl-title-main {
+  display: block;
+  /* animé par GSAP depuis y: 110% */
+}
+
+/* ── Ligne en italique serif ───────────── */
+.tl-handwrite {
+  display: inline-block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.9em;
+  white-space: nowrap;
+  letter-spacing: -1px;
+  /* masque qui se retire de gauche à droite */
+  clip-path: inset(0 100% 0 0);
+}
+
+.tl-handwrite.writing {
+  transition: clip-path 1.6s cubic-bezier(0.4, 0, 0.2, 1);
+  clip-path: inset(0 0% 0 0);
+}
+
+.tl-intro-sub {
+  font-size: 18px;
+  color: #707070;
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+@keyframes tl-hint-in  { to { opacity: 1; } }
+
+
+/* ── Section timeline ────────────────────── */
+.tl-section {
+  position: relative;
+  width: 100%;
+  /* height défini en JS selon le nb de jalons */
+  min-height: 3600px;
+}
+
+/* ── SVG path ────────────────────────────── */
+.tl-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tl-path {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tl-dot-start,
+.tl-dot-end {
+  transition: opacity 0.3s;
+}
+
+.tl-milestone-dot {
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  transform-origin: center;
+  transform: scale(0);
+}
+
+.tl-milestone-dot.dot-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ── Cards ───────────────────────────────── */
+.tl-items {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tl-item {
+  position: absolute;
+  top: 0; /* valeur réelle : var(--tl-y) - 60px, gérée en JS */
+  pointer-events: all;
+  width: 380px;
+  opacity: 0;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.tl-item.tl-left {
+  left: 220px;
+  transform: translateX(-20px);
+}
+
+.tl-item.tl-right {
+  right: 220px;
+  transform: translateX(20px);
+}
+
+.tl-item.tl-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.tl-card {
+  padding: 28px 32px;
+  background: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 16px;
+}
+
+.tl-date {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #707070;
+  margin-bottom: 10px;
+}
+
+.tl-card h3 {
+  font-family: 'Syne', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.tl-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #707070;
+  margin: 0;
+}
+
+/* ── Dernier jalon (point d'arrivée) ─────── */
+.tl-end-block {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 420px;
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform-origin: center top;
+  top: 0; /* géré en JS */
+  pointer-events: all;
+}
+
+.tl-end-block.tl-visible {
+  opacity: 1;
+}
+
+.tl-end-card {
+  padding: 36px 40px;
+  background: #0A0A0A;
+  color: #FAFAFA;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.tl-end-card .tl-date {
+  color: rgba(250,250,250,0.4);
+}
+
+.tl-end-card h3 {
+  font-family: 'Syne', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+  color: #FAFAFA;
+}
+
+.tl-end-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(250,250,250,0.65);
+  margin-bottom: 20px;
+}
+
+.tl-end-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.tl-end-tags span {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 100px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.5px;
+}
+
+/* ── CTA final ───────────────────────────── */
+.tl-cta-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 48px 0;
+}
+
+.tl-cta-spacer {
+  height: 180px; /* espace vide sous le bouton */
+}
+
+.tl-cta-inner {
+  text-align: center;
+  width: auto;
+}
+
+.tl-cta-label {
+  font-size: 13px;
+  color: #707070;
+  letter-spacing: 0.5px;
+  margin-bottom: 28px;
+}
+
+.tl-cta-title {
+  font-family: 'Syne', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(56px, 8vw, 100px);
+  line-height: 1.0;
+  letter-spacing: -3px;
+  margin-bottom: 52px;
+  white-space: nowrap;
+}
+
+.tl-cta-line {
+  display: block;
+  line-height: 1.05;
+}
+
+.tl-cta-btn-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* Bouton avec cercle qui grossit */
+.tl-enter-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #0A0A0A;
+  color: #FAFAFA;
+  border: none;
+  padding: 20px 40px;
+  border-radius: 100px;
+  cursor: none;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  letter-spacing: -0.2px;
+}
+
+.tl-enter-btn:hover {
+  transform: scale(1.03);
+}
+
+.tl-btn-circle {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+  pointer-events: none;
+}
+
+.tl-enter-btn:hover .tl-btn-circle {
+  width: 300px;
+  height: 300px;
+}
+
+/* ── Overlay transition sortante ─────────── */
+#tl-transition-out {
+  position: fixed;
+  inset: 0;
+  background: #0A0A0A;
+  clip-path: circle(0px at 50% 50%);
+  z-index: 10000;
+  pointer-events: none;
+}
+
+/* ── Mobile ──────────────────────────────── */
+@media (max-width: 900px) {
+  .tl-intro-section { padding: 0 24px; }
+  .tl-intro-title { letter-spacing: -1.5px; }
+  .tl-item { width: 260px !important; }
+  .tl-item.tl-left { left: 100px !important; }
+  .tl-item.tl-right { right: 100px !important; }
+  .tl-end-block { width: 280px !important; }
+  .tl-cta-section { padding: 0 24px; }
+}

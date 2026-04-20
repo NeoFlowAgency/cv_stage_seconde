@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Own Jarvis — Noakim Grelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"/>
+  <link rel="stylesheet" href="/src/project.css"/>
+</head>
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+  <nav id="nav">
+    <a class="nav-logo" href="/">← NG</a>
+    <div class="nav-links">
+      <a href="/portfolio.html#projects">Projets</a>
+      <a href="/portfolio.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="proj-hero">
+    <div class="proj-hero-inner">
+      <span class="proj-category">IA · Hardware · En cours</span>
+      <h1 class="proj-title">My Own Jarvis</h1>
+      <p class="proj-lead">Un assistant IA domestique incarné dans un robot physique. V1 fonctionnelle depuis février 2026. V2 en cours de construction — plus grande, plus capable.</p>
+      <div class="proj-meta">
+        <div class="proj-meta-item"><span class="proj-meta-label">V1 terminée</span><span class="proj-meta-value">Février 2026</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">V2 en cours</span><span class="proj-meta-value">Mars 2026 →</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">IA</span><span class="proj-meta-value">100% locale, zéro cloud</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Statut</span><span class="proj-meta-value">🔧 En construction</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="proj-illo-banner">
+    <svg viewBox="0 0 640 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Corps robot -->
+      <rect x="248" y="80"  width="144" height="110" rx="8"  stroke="#0A0A0A" stroke-width="1.5"/>
+      <!-- Tête robot -->
+      <rect x="264" y="20"  width="112" height="72"  rx="10" stroke="#0A0A0A" stroke-width="1.5"/>
+      <!-- Cou -->
+      <rect x="300" y="90"  width="40"  height="16"  rx="4"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Écran OLED — expression visage -->
+      <rect x="278" y="30"  width="84"  height="50"  rx="6"  fill="#0A0A0A" opacity="0.08"/>
+      <rect x="278" y="30"  width="84"  height="50"  rx="6"  stroke="#0A0A0A" stroke-width="1"/>
+      <!-- Yeux OLED -->
+      <rect x="289" y="40"  width="22"  height="16"  rx="4"  fill="#0A0A0A" opacity="0.2"/>
+      <rect x="329" y="40"  width="22"  height="16"  rx="4"  fill="#0A0A0A" opacity="0.2"/>
+      <!-- Bouche OLED -->
+      <path d="M 295 64 Q 320 72 345 64" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      <!-- Bras gauche -->
+      <rect x="200" y="86"  width="48"  height="24"  rx="6"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Bras droit -->
+      <rect x="392" y="86"  width="48"  height="24"  rx="6"  stroke="#0A0A0A" stroke-width="1" opacity="0.4"/>
+      <!-- Antenne -->
+      <line x1="320" y1="20" x2="320" y2="8"  stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="320" cy="6" r="3" fill="#0A0A0A" opacity="0.5"/>
+      <!-- Bouton on/off corps -->
+      <circle cx="320" cy="118" r="8" stroke="#0A0A0A" stroke-width="1.5"/>
+      <circle cx="320" cy="118" r="3" fill="#0A0A0A" opacity="0.3"/>
+      <!-- Grilles corps -->
+      <rect x="262" y="136" width="116" height="40" rx="4" stroke="#0A0A0A" stroke-width="1" opacity="0.2"/>
+      <line x1="270" y1="144" x2="370" y2="144" stroke="#0A0A0A" stroke-width="1" opacity="0.12"/>
+      <line x1="270" y1="152" x2="370" y2="152" stroke="#0A0A0A" stroke-width="1" opacity="0.12"/>
+      <line x1="270" y1="160" x2="370" y2="160" stroke="#0A0A0A" stroke-width="1" opacity="0.12"/>
+      <!-- Ondes audio -->
+      <path d="M 130 90 Q 140 90 140 100 Q 140 110 130 110" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.25"/>
+      <path d="M 115 80 Q 130 80 130 100 Q 130 120 115 120" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.15"/>
+      <path d="M 100 70 Q 120 70 120 100 Q 120 130 100 130" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.08"/>
+      <!-- Ondes côté PC -->
+      <path d="M 510 90 Q 500 90 500 100 Q 500 110 510 110" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.25"/>
+      <path d="M 525 80 Q 510 80 510 100 Q 510 120 525 120" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.15"/>
+      <!-- Label -->
+      <text x="320" y="196" font-family="monospace" font-size="9" fill="#0A0A0A" opacity="0.25" text-anchor="middle">JARVIS V1 — ESP32 · 1695L Flask · 979L Arduino</text>
+    </svg>
+  </div>
+
+  <main class="proj-content">
+
+    <section class="proj-block">
+      <span class="proj-block-label">L'origine</span>
+      <h2>Un rangement de chambre qui change tout.</h2>
+      <p>Février 2026. En rangeant ma chambre je retrouve des composants : un ESP32, un écran OLED, des servomoteurs. En quelques semaines, j'assemble Jarvis V1 : un robot qui tourne la tête, exprime des émotions sur son écran, et répond vocalement grâce à une IA qui tourne entièrement en local sur mon PC.</p>
+      <p>Le mot-clé "Neo" réveille l'assistant. Whisper transcrit la question. Ollama génère la réponse. Piper TTS la dit à voix haute. Zéro cloud, zéro abonnement, zéro latence réseau.</p>
+    </section>
+
+    <!-- Stats réelles -->
+    <section class="proj-block">
+      <span class="proj-block-label">En chiffres</span>
+      <h2>Ce que représente ce projet.</h2>
+      <div class="proj-stats-grid">
+        <div class="proj-stat">
+          <span class="proj-stat-number">1 695</span>
+          <span class="proj-stat-label">Lignes Python (Flask)</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">979</span>
+          <span class="proj-stat-label">Lignes C++ (Arduino)</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">14</span>
+          <span class="proj-stat-label">Pages app web</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">3</span>
+          <span class="proj-stat-label">Langages (C++, Python, TypeScript)</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">0%</span>
+          <span class="proj-stat-label">Cloud — tout tourne en local</span>
+        </div>
+        <div class="proj-stat">
+          <span class="proj-stat-number">V2</span>
+          <span class="proj-stat-label">En cours de construction</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Hardware — V1</span>
+      <h2>Les composants utilisés.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="6" y="8" width="24" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="1" opacity="0.4"/><line x1="4" y1="13" x2="6" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="19" x2="6" y2="19" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="13" x2="32" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="19" x2="32" y2="19" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>ESP32</h3>
+          <p>Microcontrôleur principal. WiFi intégré pour communication avec Flask. Serveur HTTP embarqué sur port 80.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="8" y="8" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="22" x2="18" y2="28" stroke="currentColor" stroke-width="1.5"/><line x1="12" y1="28" x2="24" y2="28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="15" r="2" stroke="currentColor" stroke-width="1" opacity="0.5"/><circle cx="24" cy="15" r="2" stroke="currentColor" stroke-width="1" opacity="0.5"/></svg>
+          <h3>OLED SSD1306 128×64</h3>
+          <p>Écran I2C (SDA=21, SCL=22). Affiche 6 expressions : content, triste, surpris, colère, amoureux, neutre.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 6v6M18 24v6M6 18h6M24 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="18" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Servo + Clavier 4×4</h3>
+          <p>Servo sur GPIO18 — rotation tête 0°–180°. Clavier matriciel (R1-R4: 13,12,14,27 / C1-C4: 5,17,33,32).</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M8 18c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 18c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="18" r="2" fill="currentColor"/><path d="M18 20v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Audio I2S</h3>
+          <p>Ampli I2S pour la restitution vocale. BCLK=26, LRC=25, DIN=23. Sample rate 22050 Hz, WAV PCM 16-bit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Software — pipeline IA</span>
+      <h2>Comment ça fonctionne sous le capot.</h2>
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="14" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 28c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Wake word "Neo"</h3>
+          <p>Whisper tiny écoute en continu (RMS threshold). Dès qu'il entend "Neo", il enclenche l'enregistrement.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M8 18h4l3-8 4 16 3-10 3 6 3-4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Whisper large-v3 → Ollama</h3>
+          <p>Transcription via Whisper large-v3. Réponse générée par LLM local (llama3.2:3b ou qwen2.5:14b selon le besoin).</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M6 18c0-6.6 5.4-12 12-12s12 5.4 12 12-5.4 12-12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M6 18h6M24 18h6M18 6v6M18 24v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Piper TTS → TCP audio</h3>
+          <p>Synthèse vocale française (fr_FR-upmc-medium). Audio streamé en TCP raw WAV vers l'ESP32 sur socket dédié.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="10" width="28" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M14 28v4M22 28v4M10 32h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M10 18l3 3 5-6 3 3 5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>App web de contrôle</h3>
+          <p>Next.js + Three.js. Dashboard, vue robot 3D, clavier virtuel, conversation en temps réel via polling 500ms.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">V2 — Bras Robotique</span>
+      <h2>Le corps de Jarvis.</h2>
+      <p>La V2, c'est Jarvis avec un corps. J'ai démonté la V1 et construit un bras robotique articulé sur base OpenClaw — les deux font partie du même projet. L'objectif : Jarvis voit, pense, parle, <em>et</em> agit physiquement.</p>
+
+      <div class="feat-grid" style="margin-top: 28px">
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="3" fill="currentColor" opacity="0.3"/></svg>
+          <h3>Structure OpenClaw</h3>
+          <p>Pièces imprimées en 3D. 5 axes articulés, pince à 2 doigts. Assemblage boulonné.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="13" x2="18" y2="23" stroke="currentColor" stroke-width="2"/></svg>
+          <h3>5 × Servo SG90</h3>
+          <p>Signal PWM depuis ESP32. Alimentation 5V dédiée séparée pour éviter les chutes de tension.</p>
+        </div>
+        <div class="feat">
+          <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M8 18h4l3-8 4 16 3-10 3 6 3-4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>API REST → Flask</h3>
+          <p>L'ESP32 expose des endpoints HTTP. Flask envoie des séquences de mouvement — Jarvis dit, le bras fait.</p>
+        </div>
+      </div>
+
+      <ul class="learned-list" style="margin-top: 28px">
+        <li>Contrôle du PC : lancer des apps, gérer la musique, répondre aux notifications.</li>
+        <li>Architecture Flask plus robuste avec gestion d'état propre et reconnexion automatique.</li>
+        <li>Objectif final : un vrai agent IA avec accès à des outils (calendrier, domotique, rappels).</li>
+      </ul>
+    </section>
+
+    <section class="proj-block">
+      <span class="proj-block-label">Stack technique</span>
+      <h2>Les outils utilisés.</h2>
+      <div class="proj-tags">
+        <span>ESP32</span><span>Arduino IDE</span><span>C++</span>
+        <span>Python Flask</span><span>Whisper tiny & large-v3</span>
+        <span>Ollama</span><span>llama3.2</span><span>Piper TTS</span>
+        <span>I2S audio</span><span>OLED SSD1306</span><span>Next.js</span>
+        <span>Three.js</span><span>TypeScript</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="proj-footer">
+    <a href="/projects/neoflow-agency.html" class="footer-link">← Neoflow Agency</a>
+    <a href="/projects/horizon-drone.html" class="footer-link">Horizon Drone →</a>
+  </footer>
+
+
+  <script type="module" src="/src/project-page.js"></script>
+</body>
+</html>
