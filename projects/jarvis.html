@@ -85,7 +85,8 @@
       <span class="proj-block-label">L'origine</span>
       <h2>Un rangement de chambre qui change tout.</h2>
       <p>Février 2026. En rangeant ma chambre je retrouve des composants : un ESP32, un écran OLED, des servomoteurs. En quelques semaines, j'assemble Jarvis V1 : un robot qui tourne la tête, exprime des émotions sur son écran, et répond vocalement grâce à une IA qui tourne entièrement en local sur mon PC.</p>
-      <p>Le mot-clé "Neo" réveille l'assistant. Whisper transcrit la question. Ollama génère la réponse. Piper TTS la dit à voix haute. Zéro cloud, zéro abonnement, zéro latence réseau.</p>
+      <p>Le mot-clé "Neo" réveille l'assistant. Whisper transcrit la question. Ollama génère la réponse. Piper TTS la dit à voix haute. Zéro cloud, zéro abonnement, zéro latence réseau. Jarvis est aujourd'hui pleinement fonctionnel sur mon PC — il peut effectuer des actions directement sur la machine : lancer des applications, gérer la musique, répondre aux notifications.</p>
+      <p>Quant au robot physique (la V1), je l'ai totalement démonté. La raison : je travaille désormais sur un projet encore plus ambitieux — intégrer Jarvis à un bras robotique capable d'agir concrètement dans le monde physique.</p>
     </section>
 
     <!-- Stats réelles -->
@@ -176,31 +177,31 @@
 
     <section class="proj-block">
       <span class="proj-block-label">V2 — Bras Robotique</span>
-      <h2>Le corps de Jarvis.</h2>
-      <p>La V2, c'est Jarvis avec un corps. J'ai démonté la V1 et construit un bras robotique articulé sur base OpenClaw — les deux font partie du même projet. L'objectif : Jarvis voit, pense, parle, <em>et</em> agit physiquement.</p>
+      <h2>Le prochain corps de Jarvis.</h2>
+      <p>Le robot physique de la V1 est aujourd'hui complètement démonté — et c'est intentionnel. Je travaille sur une version bien plus ambitieuse : connecter le cerveau de Jarvis, qui tourne déjà parfaitement sur mon PC, à un bras robotique 5 axes. L'objectif : Jarvis ne se contente plus de parler, il <em>agit</em> physiquement.</p>
 
       <div class="feat-grid" style="margin-top: 28px">
         <div class="feat">
           <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="3" fill="currentColor" opacity="0.3"/></svg>
-          <h3>Structure OpenClaw</h3>
-          <p>Pièces imprimées en 3D. 5 axes articulés, pince à 2 doigts. Assemblage boulonné.</p>
+          <h3>Bras 5 axes imprimé en 3D</h3>
+          <p>Structure articulée avec pince. Pièces conçues et imprimées en 3D, assemblage boulonné.</p>
         </div>
         <div class="feat">
           <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M18 4v6M18 26v6M4 18h6M26 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="13" x2="18" y2="23" stroke="currentColor" stroke-width="2"/></svg>
           <h3>5 × Servo SG90</h3>
-          <p>Signal PWM depuis ESP32. Alimentation 5V dédiée séparée pour éviter les chutes de tension.</p>
+          <p>Contrôle PWM via ESP32. Alimentation 5V séparée pour éviter les chutes de tension.</p>
         </div>
         <div class="feat">
           <svg class="feat-icon" viewBox="0 0 36 36" fill="none"><path d="M8 18h4l3-8 4 16 3-10 3 6 3-4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>API REST → Flask</h3>
-          <p>L'ESP32 expose des endpoints HTTP. Flask envoie des séquences de mouvement — Jarvis dit, le bras fait.</p>
+          <h3>Jarvis comme cerveau</h3>
+          <p>Jarvis, déjà fonctionnel sur PC, pilote le bras via Flask. Il parle — et le bras exécute.</p>
         </div>
       </div>
 
       <ul class="learned-list" style="margin-top: 28px">
-        <li>Contrôle du PC : lancer des apps, gérer la musique, répondre aux notifications.</li>
-        <li>Architecture Flask plus robuste avec gestion d'état propre et reconnexion automatique.</li>
-        <li>Objectif final : un vrai agent IA avec accès à des outils (calendrier, domotique, rappels).</li>
+        <li>Jarvis fonctionne déjà en local sur mon PC : il contrôle des applications, la musique et les notifications.</li>
+        <li>La V2 vise à lui donner une présence physique réelle dans le monde.</li>
+        <li>Objectif final : un agent IA avec accès à des outils (calendrier, domotique, rappels) et un corps.</li>
       </ul>
     </section>
 
