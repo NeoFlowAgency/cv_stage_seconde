@@ -879,16 +879,137 @@ body {
 /* ═══════════════════════════════════════════════════════════
    RESPONSIVE
 ═══════════════════════════════════════════════════════════ */
+
+/* ── Hamburger ─────────────────────────────────────────── */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  pointer-events: all;
+  z-index: 201;
+}
+.nav-hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+#nav.nav-open .nav-hamburger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+#nav.nav-open .nav-hamburger span:nth-child(2) { opacity: 0; }
+#nav.nav-open .nav-hamburger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── Laptop / tablette (≤ 1200px) ─────────────────────── */
+@media (max-width: 1200px) {
+  .about-top    { gap: 56px; }
+  .about-stats  { padding: 32px; }
+  .stat-number  { font-size: 52px; letter-spacing: -2px; }
+  .skills-grid  { grid-template-columns: repeat(2, 1fr); }
+  .about-method { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ── Tablette / petit laptop (≤ 900px) ─────────────────── */
 @media (max-width: 900px) {
   body { cursor: auto; }
   #cursor-dot, #cursor-ring { display: none; }
+
+  /* Nav */
   #nav { padding: 0 24px; }
-  .nav-links { display: none; }
-  #hero, #about, #skills, #contact { padding-left: 24px; padding-right: 24px; }
+  .nav-hamburger { display: flex; }
+  .nav-links {
+    position: fixed;
+    top: 0; right: 0; bottom: 0;
+    width: 240px;
+    background: var(--white);
+    border-left: 1px solid var(--border);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 48px 32px;
+    gap: 28px;
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+    z-index: 200;
+    display: flex !important;
+  }
+  .nav-links a {
+    font-size: 16px;
+    opacity: 0.6;
+    cursor: pointer;
+  }
+  #nav.nav-open .nav-links {
+    transform: translateX(0);
+    pointer-events: all;
+  }
+
+  /* Sections padding */
+  #hero, #about, #skills, #contact {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
   #projects { padding-left: 24px; }
-  .about-inner { grid-template-columns: 1fr; gap: 56px; }
-  .skills-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .section-divider { padding: 0 24px; }
+
+  /* Hero positional overrides */
+  .hero-label      { left: 24px; }
+  .hero-scroll-hint { left: 24px; }
+  .hero-year       { right: 24px; }
+
+  /* About — passage en colonne unique (correction du bug .about-inner → .about-top) */
+  .about-top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .about-method { grid-template-columns: 1fr 1fr; }
+
+  /* Skills */
+  .skills-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+
+  /* Contact */
+  .contact-illo    { display: none; }
+  .contact-footer  { left: 24px; right: 24px; }
+}
+
+/* ── Mobile (≤ 600px) ──────────────────────────────────── */
+@media (max-width: 600px) {
+  #hero, #about, #skills, #contact {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  #about, #skills { padding-top: 80px; padding-bottom: 80px; }
+  #projects { padding-left: 20px; padding-top: 80px; padding-bottom: 80px; }
+
+  .hero-name      { letter-spacing: -3px; }
+  .about-heading  { letter-spacing: -0.5px; }
+  .skills-heading { letter-spacing: -1px; }
+
+  .about-method   { grid-template-columns: 1fr; }
+  .method-item    { padding: 28px 24px; }
+  .method-item:last-child { border-right: none; }
+
+  .skills-grid    { grid-template-columns: 1fr; }
+
+  /* Projets : scroll horizontal natif sur mobile */
+  .projects-track-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+  }
+  .projects-track { flex-wrap: nowrap; }
+  .project-card   { flex: 0 0 82vw; }
+
+  .contact-heading { letter-spacing: -2px; }
+  .contact-footer  { flex-direction: column; gap: 4px; }
+
+  .about-stats  { padding: 28px 20px; }
+  .stat-number  { font-size: 44px; }
 }
 
 /* ═══════════════════════════════════════════════════════════
