@@ -1,4 +1,8 @@
 import { gsap } from 'gsap';
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Analytics
+inject();
 
 // ── Curseur ────────────────────────────────────────────────────
 const dot  = document.getElementById('cursor-dot');
